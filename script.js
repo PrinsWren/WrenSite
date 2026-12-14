@@ -47,8 +47,8 @@ const DEFAULT_CONFIG = {
     blog_nl_title: "Blog [Nederlands]",
     blog_nl_desc: "Verhalen, gebedspunten en langere updates in het Nederlands.",
     blog_nl_cta: "Lees berichten →",
-    social_note: "Short videos — posted first on Instagram, also on YouTube & TikTok",
-    social_main_badge: "Main",
+    instagram_badge: "Main",
+    instagram_desc: "Posts, photos & short videos (also reposted to YouTube & TikTok)",
     sponsor_badge: "Support",
     sponsor_title: "Sponsor me",
     sponsor_desc:
@@ -95,8 +95,8 @@ const DEFAULT_CONFIG = {
     blog_nl_title: "Blog [Nederlands]",
     blog_nl_desc: "Verhalen, gebedspunten en langere updates in het Nederlands.",
     blog_nl_cta: "Lees berichten →",
-    social_note: "Korte video's — eerst op Instagram, ook op YouTube & TikTok",
-    social_main_badge: "Hoofdkanaal",
+    instagram_badge: "Hoofdkanaal",
+    instagram_desc: "Berichten, foto's & korte video's (ook op YouTube & TikTok)",
     sponsor_badge: "Steun",
     sponsor_title: "Sponsor mij",
     sponsor_desc:
@@ -269,18 +269,14 @@ function setLanguage(lang) {
     }
   });
 
-  // Hide optional pills/notes if left empty in config.md
+  // Hide optional pills/badges if left empty in config.md
   const currentlyPill = document.getElementById("currently-pill");
   if (currentlyPill) {
     currentlyPill.hidden = !dict.currently_text;
   }
-  const socialNote = document.getElementById("social-note");
-  if (socialNote) {
-    socialNote.hidden = !dict.social_note;
-  }
-  const mainBadge = document.getElementById("social-main-badge");
-  if (mainBadge) {
-    mainBadge.hidden = !dict.social_main_badge;
+  const igBadge = document.getElementById("instagram-badge");
+  if (igBadge) {
+    igBadge.hidden = !dict.instagram_badge;
   }
 
   document.querySelectorAll(".lang-btn").forEach((btn) => {

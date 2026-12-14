@@ -73,8 +73,8 @@
 - blog_nl_cta: Lees berichten →
 
 ### Social Media
-- social_note: Short videos — posted first on Instagram, also on YouTube & TikTok
-- social_main_badge: Main
+- instagram_badge: Main
+- instagram_desc: Posts, photos & short videos (also reposted to YouTube & TikTok)
 
 ### More Cards (Sponsor & Contact)
 - sponsor_badge: Support
@@ -132,8 +132,8 @@
 - blog_nl_cta: Lees berichten →
 
 ### Social Media
-- social_note: Korte video's — eerst op Instagram, ook op YouTube & TikTok
-- social_main_badge: Hoofdkanaal
+- instagram_badge: Hoofdkanaal
+- instagram_desc: Berichten, foto's & korte video's (ook op YouTube & TikTok)
 
 ### Meer-kaarten (Sponsor & Contact)
 - sponsor_badge: Steun
