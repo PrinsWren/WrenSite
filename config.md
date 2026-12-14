@@ -80,7 +80,7 @@
 
 ### Social Media
 - social_note_title: Short videos & updates
-- social_note_body: On my Instagram, I take you along on the day-to-day adventure of trying to follow divine quests. The Reels are also reposted on YouTube & TikTok.
+- social_note_body: On my Instagram, I take you along on the everyday adventure of becoming and being a missionary. The Reels are also reposted on YouTube & TikTok.
 
 ### More Cards (Sponsor & Contact)
 - sponsor_badge: Support
@@ -133,7 +133,7 @@
 
 ### Social Media
 - social_note_title: Korte video's & updates
-- social_note_body: Op mijn Instagram neem ik je mee in het dagdagelijkse avontuur om goddelijke quests te proberen volgen. De Reels worden ook opnieuw gedeeld op YouTube & TikTok.
+- social_note_body: Op mijn Instagram neem ik je mee in het dagdagelijkse avontuur van zendeling worden en zijn. De Reels worden ook opnieuw gedeeld op YouTube & TikTok.
 
 ### Meer-kaarten (Sponsor & Contact)
 - sponsor_badge: Steun
