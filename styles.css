@@ -597,26 +597,24 @@ body.is-loading .corkboard {
   pointer-events: none;
 }
 
-/* Punched spiral binder holes aligned along the left margin */
+/* Repeating punched spiral binder holes that scale cleanly to any text length */
 .notebook-holes {
   position: absolute;
-  top: 22px;
-  bottom: 22px;
+  top: 18px;
+  bottom: 18px;
   left: 11px;
-  width: 12px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
+  width: 14px;
+  background-image: radial-gradient(
+    circle 5.5px at 6px 14px,
+    #b67f4c 0px,
+    #a56e3d 4.2px,
+    rgba(38, 18, 4, 0.52) 5.4px,
+    transparent 6px
+  );
+  background-size: 14px 42px;
+  background-repeat: repeat-y;
   pointer-events: none;
   z-index: 3;
-}
-
-.notebook-holes span {
-  width: 11px;
-  height: 11px;
-  border-radius: 999px;
-  background: #b8814d;
-  box-shadow: inset 1px 2px 3px rgba(38, 18, 4, 0.5);
 }
 
 /* Strict 28px baseline lock for every element inside .notebook-body */
