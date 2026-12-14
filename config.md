@@ -20,19 +20,19 @@
 ---
 
 ## Links
-- blog_en: https://wren.be/en
-- blog_nl: https://wren.be/nl
-- instagram: https://instagram.com/wren
-- youtube: https://youtube.com/@wren
-- tiktok: https://tiktok.com/@wren
+- blog_en: https://questing.wren.be/
+- blog_nl: https://questende.wren.be/
+- instagram: https://www.instagram.com/questingwren/
+- youtube: https://www.youtube.com/@QuestingWren
+- tiktok: https://www.tiktok.com/@questingwren
 
 ---
 
 ## Sponsor Info
 - direct_link: false
 - giving_url: https://example.com/give-to-wren
-- iban: BE00 0000 0000 0000
-- organization: Your Mission Organization · Ref: Wren
+- iban: BE71 9050 6599 5369
+- name: Wiebren Prins · Ref: gift
 
 > Set `direct_link: true` if you want clicking "Sponsor me" to open `giving_url` directly
 > instead of showing the support info popup.
@@ -42,7 +42,7 @@
 ## Contact Info
 - direct_link: false
 - form_url:
-- email: hello@wren.be
+- email: Questing@wren.be
 
 > Set `direct_link: true` and fill in `form_url` if you want to link directly to an external form.
 
@@ -51,11 +51,11 @@
 ## English Text
 
 ### Intro & Welcome Note
-- role: Missionary · Stories & Videos
+- role: Following Quests from God aka missionary
 - welcome_kicker: Welcome!
 - welcome_heading: Glad you stopped by my corner of the web.
-- welcome_body: Here you can read my English and Dutch blogs, catch occasional short videos, or find out how to get in touch and partner with my work.
-- currently_text: Currently: writing new updates & filming shorts
+- welcome_body: Here you can read my English and Dutch blogs, my social media, or find out how to get in touch and partner with my work. currently these are innactive as i work on finishing my schoolwork
+- currently_text: Currently: Finishing school before going on the next quest
 
 ### Category Labels
 - category_blog: Blog
@@ -64,17 +64,17 @@
 
 ### Blog Cards
 - blog_en_stamp: English
-- blog_en_title: Blog [English]
-- blog_en_desc: Stories from the field, reflections, and longer updates in English.
+- blog_en_title: QuestingWren Blog [English]
+- blog_en_desc: Monthly blog sharing longer updates and my experiences following "quests" from above.
 - blog_en_cta: Read posts →
 - blog_nl_stamp: Nederlands
-- blog_nl_title: Blog [Nederlands]
-- blog_nl_desc: Verhalen, gebedspunten en langere updates in het Nederlands.
+- blog_nl_title: QuestingWrenBlog [Nederlands]
+- blog_nl_desc: Maandelijkse blog, langere updates en mijn ervaring "Quests" van boven te volgen.
 - blog_nl_cta: Lees berichten →
 
 ### Social Media
 - social_note_title: Short videos & updates
-- social_note_body: I share photos and short videos on Instagram, and repost the videos to YouTube & TikTok.
+- social_note_body: Op mijn instagram neem ik je mee in het dag dagelijkse avontuur van Godelijke questen te proberen volgen, de reels worden ook herpost op YouTube & TikTok
 
 ### More Cards (Sponsor & Contact)
 - sponsor_badge: Support
@@ -110,11 +110,11 @@
 ## Nederlands Text
 
 ### Intro & Welkomstbriefje
-- role: Zendeling · Verhalen & Video's
+- role: Questen volgen van God, M.a.w. zendeling
 - welcome_kicker: Welkom!
 - welcome_heading: Fijn dat je even langskomt op mijn plekje online.
-- welcome_body: Hier vind je mijn Nederlandse en Engelse blog, af en toe een korte video, en alle info om contact op te nemen of mijn werk te steunen.
-- currently_text: Nu bezig met: nieuwe updates schrijven & korte video's
+- welcome_body: Hier vind je mijn Nederlandse en Engelse blog, mijn sociale media, en alle info om contact op te nemen of mijn werk te steunen. momenteel wat inactief om mijn studies af te werken
+- currently_text: Nu bezig met: School afwerken voor ik op de volgende "quest" ga
 
 ### Categorie-labels
 - category_blog: Blog
