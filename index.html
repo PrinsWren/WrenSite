@@ -107,30 +107,14 @@
 
         <!-- Section 2: Social media -->
         <section class="board-section" aria-labelledby="heading-socials">
-          <div class="tape-label" id="heading-socials" data-field="category_social">Social media</div>
+          <div class="section-header-row">
+            <div class="tape-label" id="heading-socials" data-field="category_social">Social media</div>
+            <span class="section-note" id="social-note" data-field="social_note">Short videos — posted first on Instagram, also on YouTube &amp; TikTok</span>
+          </div>
 
           <div class="social-grid">
-            <!-- YouTube: 35mm Filmstrip -->
-            <a href="#youtube" id="link-youtube" class="social-card film-card tilt-slight-right" target="_blank" rel="noopener noreferrer">
-              <span class="pin pin--red pin--sm" aria-hidden="true"></span>
-              <div class="film-sprockets" aria-hidden="true"></div>
-              <div class="film-inner">
-                <div class="film-head">
-                  <span class="social-icon social-icon--yt" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="currentColor">
-                      <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/>
-                    </svg>
-                  </span>
-                  <span class="film-tag" data-field="youtube_tag">REEL 01</span>
-                </div>
-                <h2 class="social-title" data-field="youtube_title">YouTube</h2>
-                <p class="social-desc" data-field="youtube_desc">Shorts &amp; occasional videos</p>
-              </div>
-              <div class="film-sprockets" aria-hidden="true"></div>
-            </a>
-
-            <!-- Instagram: Mini Polaroid -->
-            <a href="#instagram" id="link-instagram" class="social-card mini-polaroid tilt-slight-left" target="_blank" rel="noopener noreferrer">
+            <!-- Instagram (Main): Mini Polaroid -->
+            <a href="#instagram" id="link-instagram" class="social-card mini-polaroid social-card--main tilt-slight-left" target="_blank" rel="noopener noreferrer">
               <span class="pin pin--amber pin--sm" aria-hidden="true"></span>
               <div class="mini-polaroid-frame" aria-hidden="true">
                 <span class="social-icon social-icon--ig">
@@ -140,16 +124,34 @@
                     <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
                   </svg>
                 </span>
-                <span class="mini-polaroid-date" data-field="instagram_tag">35MM</span>
+                <span class="main-platform-badge" id="social-main-badge" data-field="social_main_badge">Main</span>
               </div>
               <div class="mini-polaroid-caption">
-                <h2 class="social-title" data-field="instagram_title">Instagram</h2>
-                <p class="social-desc" data-field="instagram_desc">Reels, photos &amp; everyday life</p>
+                <h2 class="social-title">Instagram</h2>
+                <span class="social-arrow" aria-hidden="true">↗</span>
               </div>
             </a>
 
+            <!-- YouTube: 35mm Filmstrip -->
+            <a href="#youtube" id="link-youtube" class="social-card film-card tilt-slight-right" target="_blank" rel="noopener noreferrer">
+              <span class="pin pin--red pin--sm" aria-hidden="true"></span>
+              <div class="film-sprockets" aria-hidden="true"></div>
+              <div class="film-inner">
+                <span class="social-icon social-icon--yt" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/>
+                  </svg>
+                </span>
+                <div class="social-label-row">
+                  <h2 class="social-title">YouTube</h2>
+                  <span class="social-arrow" aria-hidden="true">↗</span>
+                </div>
+              </div>
+              <div class="film-sprockets" aria-hidden="true"></div>
+            </a>
+
             <!-- TikTok: Risograph Sound-Clip -->
-            <a href="#tiktok" id="link-tiktok" class="social-card riso-card tilt-slight-right" target="_blank" rel="noopener noreferrer">
+            <a href="#tiktok" id="link-tiktok" class="social-card riso-card tilt-slight-left" target="_blank" rel="noopener noreferrer">
               <span class="pin pin--teal pin--sm" aria-hidden="true"></span>
               <div class="riso-inner">
                 <div class="riso-top">
@@ -162,8 +164,10 @@
                     <span></span><span></span><span></span><span></span>
                   </span>
                 </div>
-                <h2 class="social-title" data-field="tiktok_title">TikTok</h2>
-                <p class="social-desc" data-field="tiktok_desc">Quick clips &amp; reflections</p>
+                <div class="social-label-row">
+                  <h2 class="social-title">TikTok</h2>
+                  <span class="social-arrow" aria-hidden="true">↗</span>
+                </div>
               </div>
             </a>
           </div>

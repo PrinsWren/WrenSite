@@ -47,14 +47,8 @@ const DEFAULT_CONFIG = {
     blog_nl_title: "Blog [Nederlands]",
     blog_nl_desc: "Verhalen, gebedspunten en langere updates in het Nederlands.",
     blog_nl_cta: "Lees berichten →",
-    youtube_tag: "REEL 01",
-    youtube_title: "YouTube",
-    youtube_desc: "Shorts & occasional videos",
-    instagram_tag: "35MM",
-    instagram_title: "Instagram",
-    instagram_desc: "Reels, photos & everyday life",
-    tiktok_title: "TikTok",
-    tiktok_desc: "Quick clips & reflections",
+    social_note: "Short videos — posted first on Instagram, also on YouTube & TikTok",
+    social_main_badge: "Main",
     sponsor_badge: "Support",
     sponsor_title: "Sponsor me",
     sponsor_desc:
@@ -101,14 +95,8 @@ const DEFAULT_CONFIG = {
     blog_nl_title: "Blog [Nederlands]",
     blog_nl_desc: "Verhalen, gebedspunten en langere updates in het Nederlands.",
     blog_nl_cta: "Lees berichten →",
-    youtube_tag: "REEL 01",
-    youtube_title: "YouTube",
-    youtube_desc: "Shorts & af en toe een video",
-    instagram_tag: "35MM",
-    instagram_title: "Instagram",
-    instagram_desc: "Reels, foto's & dagelijks leven",
-    tiktok_title: "TikTok",
-    tiktok_desc: "Korte clips & gedachten",
+    social_note: "Korte video's — eerst op Instagram, ook op YouTube & TikTok",
+    social_main_badge: "Hoofdkanaal",
     sponsor_badge: "Steun",
     sponsor_title: "Sponsor mij",
     sponsor_desc:
@@ -281,10 +269,18 @@ function setLanguage(lang) {
     }
   });
 
-  // Hide optional "currently" pill if left empty in config.md
+  // Hide optional pills/notes if left empty in config.md
   const currentlyPill = document.getElementById("currently-pill");
   if (currentlyPill) {
     currentlyPill.hidden = !dict.currently_text;
+  }
+  const socialNote = document.getElementById("social-note");
+  if (socialNote) {
+    socialNote.hidden = !dict.social_note;
+  }
+  const mainBadge = document.getElementById("social-main-badge");
+  if (mainBadge) {
+    mainBadge.hidden = !dict.social_main_badge;
   }
 
   document.querySelectorAll(".lang-btn").forEach((btn) => {

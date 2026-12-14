@@ -532,10 +532,30 @@ button:focus-visible {
   color: var(--ink);
 }
 
-/* --- Section 2: Social Media (3 Distinct Tactile Media Artifacts) --- */
+/* --- Section 2: Social Media (Instagram Main + YouTube & TikTok) --- */
+.section-header-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+}
+
+.section-note {
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: #4b3119;
+  background: rgba(253, 248, 236, 0.58);
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+.section-note[hidden] {
+  display: none;
+}
+
 .social-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: 1.4fr 1fr 1fr;
   gap: 16px;
   align-items: stretch;
 }
@@ -544,6 +564,52 @@ button:focus-visible {
   box-shadow: var(--shadow-card);
   display: flex;
   flex-direction: column;
+}
+
+/* Instagram (Main): Featured Mini Polaroid Snapshot */
+.mini-polaroid {
+  background: #ffffff;
+  border-radius: 3px;
+  padding: 22px 12px 12px;
+  gap: 10px;
+}
+
+.mini-polaroid-frame {
+  position: relative;
+  flex: 1;
+  border-radius: 2px;
+  padding: 16px 14px;
+  background: linear-gradient(135deg, #fde68a 0%, #fbcfe8 50%, #ddd6fe 100%);
+  border: 1px solid rgba(180, 110, 140, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.main-platform-badge {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #831843;
+  background: rgba(255, 255, 255, 0.86);
+  padding: 3px 8px;
+  border-radius: 999px;
+  box-shadow: 0 1px 4px rgba(131, 24, 67, 0.14);
+}
+
+.main-platform-badge[hidden] {
+  display: none;
+}
+
+.mini-polaroid-caption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 0 2px;
 }
 
 /* YouTube: 35mm Filmstrip Card */
@@ -555,7 +621,7 @@ button:focus-visible {
 }
 
 .film-sprockets {
-  height: 14px;
+  height: 13px;
   background:
     repeating-linear-gradient(
       90deg,
@@ -574,64 +640,12 @@ button:focus-visible {
   flex: 1;
   background: #fffaf7;
   margin: 0 4px;
-  padding: 16px 14px 14px;
+  padding: 15px 14px 12px;
   border-radius: 2px;
   display: flex;
   flex-direction: column;
-  gap: 6px;
-}
-
-.film-head {
-  display: flex;
-  align-items: center;
   justify-content: space-between;
-  gap: 8px;
-}
-
-.film-tag {
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  color: #b91c1c;
-  padding: 2px 6px;
-  border: 1px solid rgba(185, 28, 28, 0.35);
-  border-radius: 3px;
-  background: #fef2f2;
-}
-
-/* Instagram: Mini Polaroid Snapshot */
-.mini-polaroid {
-  background: #ffffff;
-  border-radius: 3px;
-  padding: 22px 11px 12px;
-  gap: 10px;
-}
-
-.mini-polaroid-frame {
-  position: relative;
-  border-radius: 2px;
-  padding: 14px 12px;
-  background: linear-gradient(135deg, #fef3c7 0%, #fce7f3 52%, #e0e7ff 100%);
-  border: 1px solid rgba(180, 120, 140, 0.22);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-
-.mini-polaroid-date {
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  font-weight: 700;
-  color: #9d174d;
-  opacity: 0.8;
-}
-
-.mini-polaroid-caption {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-  padding: 0 2px;
+  gap: 12px;
 }
 
 /* TikTok: Risograph Offset-Print Card */
@@ -646,10 +660,11 @@ button:focus-visible {
   flex: 1;
   background: #fcfbfa;
   border-radius: 3px;
-  padding: 20px 14px 14px;
+  padding: 20px 14px 12px;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  justify-content: space-between;
+  gap: 12px;
 }
 
 .riso-top {
@@ -678,9 +693,9 @@ button:focus-visible {
 .sound-bars span:nth-child(4) { height: 13px; background: #0d9488; }
 
 .social-icon {
-  width: 36px;
-  height: 36px;
-  border-radius: 8px;
+  width: 38px;
+  height: 38px;
+  border-radius: 9px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -688,27 +703,32 @@ button:focus-visible {
 }
 
 .social-icon svg {
-  width: 19px;
-  height: 19px;
+  width: 20px;
+  height: 20px;
 }
 
 .social-icon--yt { background: #fee2e2; color: #dc2626; }
-.social-icon--ig { background: rgba(255, 255, 255, 0.85); color: #c0266c; box-shadow: 0 2px 6px rgba(157, 23, 77, 0.14); }
+.social-icon--ig { background: rgba(255, 255, 255, 0.9); color: #c0266c; box-shadow: 0 2px 6px rgba(157, 23, 77, 0.16); }
 .social-icon--tt { background: #18181b; color: #ffffff; }
 
+.social-label-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
 .social-title {
-  margin: 2px 0 0;
+  margin: 0;
   font-family: var(--font-serif);
   font-size: 1.05rem;
   font-weight: 700;
   color: var(--ink);
 }
 
-.social-desc {
-  margin: 0;
-  font-size: 0.8rem;
+.social-arrow {
+  font-size: 0.92rem;
   color: var(--ink-muted);
-  line-height: 1.35;
 }
 
 /* --- Section 3: More (Wax-Sealed Stationery + Airmail Postcard) --- */
@@ -1021,9 +1041,16 @@ button:focus-visible {
   }
 
   .blog-grid,
-  .social-grid,
   .connect-grid {
     grid-template-columns: 1fr;
+  }
+
+  .social-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .social-card--main {
+    grid-column: 1 / -1;
   }
 }
 

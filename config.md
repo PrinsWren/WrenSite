@@ -22,8 +22,8 @@
 ## Links
 - blog_en: https://wren.be/en
 - blog_nl: https://wren.be/nl
-- youtube: https://youtube.com/@wren
 - instagram: https://instagram.com/wren
+- youtube: https://youtube.com/@wren
 - tiktok: https://tiktok.com/@wren
 
 ---
@@ -72,15 +72,9 @@
 - blog_nl_desc: Verhalen, gebedspunten en langere updates in het Nederlands.
 - blog_nl_cta: Lees berichten →
 
-### Social Media Cards
-- youtube_tag: REEL 01
-- youtube_title: YouTube
-- youtube_desc: Shorts & occasional videos
-- instagram_tag: 35MM
-- instagram_title: Instagram
-- instagram_desc: Reels, photos & everyday life
-- tiktok_title: TikTok
-- tiktok_desc: Quick clips & reflections
+### Social Media
+- social_note: Short videos — posted first on Instagram, also on YouTube & TikTok
+- social_main_badge: Main
 
 ### More Cards (Sponsor & Contact)
 - sponsor_badge: Support
@@ -137,15 +131,9 @@
 - blog_nl_desc: Verhalen, gebedspunten en langere updates in het Nederlands.
 - blog_nl_cta: Lees berichten →
 
-### Social Media-kaarten
-- youtube_tag: REEL 01
-- youtube_title: YouTube
-- youtube_desc: Shorts & af en toe een video
-- instagram_tag: 35MM
-- instagram_title: Instagram
-- instagram_desc: Reels, foto's & dagelijks leven
-- tiktok_title: TikTok
-- tiktok_desc: Korte clips & gedachten
+### Social Media
+- social_note: Korte video's — eerst op Instagram, ook op YouTube & TikTok
+- social_main_badge: Hoofdkanaal
 
 ### Meer-kaarten (Sponsor & Contact)
 - sponsor_badge: Steun
