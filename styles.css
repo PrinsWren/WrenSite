@@ -413,22 +413,22 @@ body.is-loading .corkboard {
 .welcome-note {
   position: relative;
   background: linear-gradient(175deg, #fffdf5 0%, #fbf3df 100%);
-  padding: 28px 26px 22px;
+  padding: 20px 26px 22px;
   border-radius: 3px;
   border-left: 4px solid #c25128;
   box-shadow: var(--shadow-card);
   display: flex;
   flex-direction: column;
   justify-content: center;
-  gap: 9px;
+  gap: 8px;
 }
 
 .note-kicker {
   margin: 0;
   font-family: var(--font-hand);
-  font-size: 1.35rem;
+  font-size: clamp(1.95rem, 3.2vw, 2.35rem);
   font-weight: 700;
-  line-height: 1;
+  line-height: 1.02;
   color: #b4411c;
 }
 
@@ -630,6 +630,10 @@ body.is-loading .corkboard {
   justify-content: flex-end;
   gap: 8px;
   padding-bottom: 3px;
+}
+
+.blog-grid--tag-left .notebook-body .card-top {
+  justify-content: space-between;
 }
 
 .notebook-body .card-title {

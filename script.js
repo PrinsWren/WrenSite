@@ -31,6 +31,7 @@ const DEFAULT_CONFIG = {
     email: "hello@wren.be"
   },
   blog_cards: {
+    language_tag_position: "right",
     blog_en_stamp: "English",
     blog_en_title: "QuestingWren Blog",
     blog_en_desc: "Monthly blog sharing longer updates and my experiences following \"quests\" from above.",
@@ -245,6 +246,13 @@ function applyProfileAndLinks() {
     photoEl.appendChild(img);
   } else {
     photoEl.innerHTML = defaultPhotoMarkup;
+  }
+
+  // Blog language tag placement (left or right)
+  const blogGrid = document.getElementById("blog-grid");
+  if (blogGrid) {
+    const tagPos = String((config.blog_cards || {}).language_tag_position || "right").toLowerCase();
+    blogGrid.classList.toggle("blog-grid--tag-left", tagPos === "left");
   }
 
   // External links

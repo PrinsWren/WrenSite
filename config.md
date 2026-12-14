@@ -52,6 +52,8 @@
 
 ## Blog Cards
 > Shared across both English and Nederlands views (each card stays in its own language).
+> Set `language_tag_position` to `left` or `right` to choose where the ENGLISH / NEDERLANDS stamp sits.
+- language_tag_position: right
 - blog_en_stamp: English
 - blog_en_title: QuestingWren Blog
 - blog_en_desc: Monthly blog sharing longer updates and my experiences following "quests" from above.
