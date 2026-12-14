@@ -79,15 +79,16 @@ const DEFAULT_CONFIG = {
     contact_modal_intro:
       "Feel free to send an email anytime — whether you have questions, want updates, or just want to connect.",
     email_label: "Email",
-    verse_1_tab: "Sent",
-    verse_1_ref: "Romans 10:14–15 (ESV)",
-    verse_1_text: "How then will they call on him in whom they have not believed? And how are they to believe in him of whom they have never heard? And how are they to hear without someone preaching? And how are they to preach unless they are sent? As it is written, “How beautiful are the feet of those who preach the good news!”",
-    verse_2_tab: "Go",
-    verse_2_ref: "Matthew 28:18–20 (ESV)",
-    verse_2_text: "And Jesus came and said to them, “All authority in heaven and on earth has been given to me. Go therefore and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, teaching them to observe all that I have commanded you. And behold, I am with you always, to the end of the age.”",
-    verse_3_tab: "Send me",
-    verse_3_ref: "Isaiah 6:8 (ESV)",
-    verse_3_text: "And I heard the voice of the Lord saying, “Whom shall I send, and who will go for us?” Then I said, “Here I am! Send me.”",
+    verse_default: "3",
+    verse_1_tab: "Go",
+    verse_1_ref: "Matthew 28:18–20 (ESV)",
+    verse_1_text: "And Jesus came and said to them, “All authority in heaven and on earth has been given to me. Go therefore and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, teaching them to observe all that I have commanded you. And behold, I am with you always, to the end of the age.”",
+    verse_2_tab: "Send me",
+    verse_2_ref: "Isaiah 6:8 (ESV)",
+    verse_2_text: "And I heard the voice of the Lord saying, “Whom shall I send, and who will go for us?” Then I said, “Here I am! Send me.”",
+    verse_3_tab: "Sent",
+    verse_3_ref: "Romans 10:14–15 (ESV)",
+    verse_3_text: "How then will they call on him in whom they have not believed? And how are they to believe in him of whom they have never heard? And how are they to hear without someone preaching? And how are they to preach unless they are sent? As it is written, “How beautiful are the feet of those who preach the good news!”",
     copy_btn: "Copy",
     copied_toast: "Copied to clipboard!",
     close_label: "Close"
@@ -129,15 +130,16 @@ const DEFAULT_CONFIG = {
     contact_modal_intro:
       "Stuur gerust een mailtje — of je nu een vraag hebt, op de hoogte wilt blijven of gewoon even wilt bijpraten.",
     email_label: "E-mail",
-    verse_1_tab: "Gezonden",
-    verse_1_ref: "Romeinen 10:14–15 (HSV)",
-    verse_1_text: "Hoe zullen zij dan Hem aanroepen in Wie zij niet geloven? En hoe zullen zij in Hem geloven van Wie zij niet gehoord hebben? En hoe zullen zij horen zonder iemand die predikt? En hoe zullen zij prediken, als zij niet gezonden worden? Zoals geschreven staat: Hoe lieflijk zijn de voeten van hen die vrede verkondigen, van hen die het goede verkondigen!",
-    verse_2_tab: "Ga heen",
-    verse_2_ref: "Mattheüs 28:18–20 (HSV)",
-    verse_2_text: "En Jezus kwam naar hen toe, sprak met hen en zei: Mij is gegeven alle macht in hemel en op aarde. Ga dan heen, onderwijs al de volken, hen dopend in de Naam van de Vader en van de Zoon en van de Heilige Geest, hun lerend alles wat Ik u geboden heb, in acht te nemen. En zie, Ik ben met u al de dagen, tot de voleinding van de wereld. Amen.",
-    verse_3_tab: "Zend mij",
-    verse_3_ref: "Jesaja 6:8 (HSV)",
-    verse_3_text: "Daarna hoorde ik de stem van de Heere. Hij zei: Wie zal Ik zenden? Wie zal er voor Ons gaan? Toen zei ik: Zie, hier ben ik, zend mij.",
+    verse_default: "3",
+    verse_1_tab: "Ga heen",
+    verse_1_ref: "Mattheüs 28:18–20 (HSV)",
+    verse_1_text: "En Jezus kwam naar hen toe, sprak met hen en zei: Mij is gegeven alle macht in hemel en op aarde. Ga dan heen, onderwijs al de volken, hen dopend in de Naam van de Vader en van de Zoon en van de Heilige Geest, hun lerend alles wat Ik u geboden heb, in acht te nemen. En zie, Ik ben met u al de dagen, tot de voleinding van de wereld. Amen.",
+    verse_2_tab: "Zend mij",
+    verse_2_ref: "Jesaja 6:8 (HSV)",
+    verse_2_text: "Daarna hoorde ik de stem van de Heere. Hij zei: Wie zal Ik zenden? Wie zal er voor Ons gaan? Toen zei ik: Zie, hier ben ik, zend mij.",
+    verse_3_tab: "Gezonden",
+    verse_3_ref: "Romeinen 10:14–15 (HSV)",
+    verse_3_text: "Hoe zullen zij dan Hem aanroepen in Wie zij niet geloven? En hoe zullen zij in Hem geloven van Wie zij niet gehoord hebben? En hoe zullen zij horen zonder iemand die predikt? En hoe zullen zij prediken, als zij niet gezonden worden? Zoals geschreven staat: Hoe lieflijk zijn de voeten van hen die vrede verkondigen, van hen die het goede verkondigen!",
     copy_btn: "Kopieer",
     copied_toast: "Gekopieerd!",
     close_label: "Sluiten"
@@ -232,7 +234,7 @@ function resolveMediaPath(val) {
 /* --- Runtime State --- */
 let config = mergeConfig(DEFAULT_CONFIG, {});
 let currentLang = "en";
-let activeVerseIndex = 0;
+let activeVerseIndex = null;
 const defaultPhotoMarkup = document.getElementById("profile-photo").innerHTML;
 
 function applyProfileAndLinks() {
@@ -342,6 +344,10 @@ function renderBibleTabs(dict) {
   }
 
   verseCard.hidden = false;
+  if (activeVerseIndex === null) {
+    const defNum = parseInt(dict.verse_default, 10);
+    activeVerseIndex = !isNaN(defNum) && defNum >= 1 && defNum <= verses.length ? defNum - 1 : 0;
+  }
   if (activeVerseIndex >= verses.length) activeVerseIndex = 0;
 
   const showVerse = (idx) => {
