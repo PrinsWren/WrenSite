@@ -97,12 +97,10 @@
 - sponsor_modal_intro: My work is made possible by generous friends, churches, and monthly partners. Thank you for considering standing with me!
 - iban_label: Bank / IBAN
 - org_label: Name / Ref
-- sponsor_donate_btn: Open Giving Page ↗
 - contact_modal_kicker: Say Hello
 - contact_modal_title: Get in touch
 - contact_modal_intro: Feel free to send an email anytime — whether you have questions, want updates, or just want to connect.
 - email_label: Email
-- send_email_btn: Open Email App →
 
 ### Footer & Small UI
 - footer_note: Thanks for visiting wren.be
@@ -146,12 +144,10 @@
 - sponsor_modal_intro: Mijn werk wordt mogelijk gemaakt door betrokken vrienden, kerken en vaste gevers. Super dankbaar voor iedereen die meedraagt!
 - iban_label: Bankrekening / IBAN
 - org_label: Naam / Omschrijving
-- sponsor_donate_btn: Open Donatiepagina ↗
 - contact_modal_kicker: Hallo zeggen
 - contact_modal_title: Neem contact op
 - contact_modal_intro: Stuur gerust een mailtje — of je nu een vraag hebt, op de hoogte wilt blijven of gewoon even wilt bijpraten.
 - email_label: E-mail
-- send_email_btn: Open Mail-app →
 
 ### Voettekst & Knoppen
 - footer_note: Bedankt voor je bezoek aan wren.be

@@ -68,14 +68,12 @@ const DEFAULT_CONFIG = {
     sponsor_modal_intro:
       "My work is made possible by generous friends, churches, and monthly partners. Thank you for considering standing with me!",
     iban_label: "Bank / IBAN",
-    org_label: "Organization / Ref",
-    sponsor_donate_btn: "Open Giving Page ↗",
+    org_label: "Name / Ref",
     contact_modal_kicker: "Say Hello",
     contact_modal_title: "Get in touch",
     contact_modal_intro:
       "Feel free to send an email anytime — whether you have questions, want updates, or just want to connect.",
     email_label: "Email",
-    send_email_btn: "Open Email App →",
     copy_btn: "Copy",
     copied_toast: "Copied to clipboard!"
   },
@@ -108,14 +106,12 @@ const DEFAULT_CONFIG = {
     sponsor_modal_intro:
       "Mijn werk wordt mogelijk gemaakt door betrokken vrienden, kerken en vaste gevers. Super dankbaar voor iedereen die meedraagt!",
     iban_label: "Bankrekening / IBAN",
-    org_label: "Organisatie / Omschrijving",
-    sponsor_donate_btn: "Open Donatiepagina ↗",
+    org_label: "Naam / Omschrijving",
     contact_modal_kicker: "Hallo zeggen",
     contact_modal_title: "Neem contact op",
     contact_modal_intro:
       "Stuur gerust een mailtje — of je nu een vraag hebt, op de hoogte wilt blijven of gewoon even wilt bijpraten.",
     email_label: "E-mail",
-    send_email_btn: "Open Mail-app →",
     copy_btn: "Kopieer",
     copied_toast: "Gekopieerd!"
   }
@@ -260,18 +256,8 @@ function applyProfileAndLinks() {
   orgRow.hidden = !sponsorOrgText;
   infoBox.hidden = !sponsor.iban && !sponsorOrgText;
 
-  const sponsorLink = document.getElementById("sponsor-external-link");
-  if (sponsor.giving_url) {
-    sponsorLink.href = sponsor.giving_url;
-    sponsorLink.hidden = false;
-  } else {
-    sponsorLink.hidden = true;
-  }
-
   // Contact modal details
-  const email = contact.email || "";
-  document.getElementById("contact-email").textContent = email;
-  document.getElementById("contact-mailto-link").href = email ? "mailto:" + email : "#";
+  document.getElementById("contact-email").textContent = contact.email || "";
 }
 
 function getTextDict(lang) {
