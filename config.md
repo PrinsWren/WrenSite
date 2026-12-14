@@ -31,7 +31,7 @@
 
 ## Sponsor Info
 - direct_link: false
-- giving_url: https://example.com/give-to-wren
+- giving_url:
 - iban: BE71 9050 6599 5369
 - name: Wiebren Prins · Ref: gift
 
@@ -56,8 +56,8 @@
 - blog_en_desc: Monthly blog sharing longer updates and my experiences following "quests" from above.
 - blog_en_cta: Read posts →
 - blog_nl_stamp: Nederlands
-- blog_nl_title: QuestingWrenBlog [Nederlands]
-- blog_nl_desc: Maandelijkse blog, langere updates en mijn ervaring "Quests" van boven te volgen.
+- blog_nl_title: QuestingWren Blog [Nederlands]
+- blog_nl_desc: Maandelijkse blog met langere updates en mijn ervaringen om "quests" van boven te volgen.
 - blog_nl_cta: Lees berichten →
 
 ---
@@ -65,10 +65,10 @@
 ## English Text
 
 ### Intro & Welcome Note
-- role: Following Quests from God aka missionary
+- role: Following quests from God (a.k.a. missionary)
 - welcome_kicker: Welcome!
 - welcome_heading: Glad you stopped by my corner of the web.
-- welcome_body: Here you can read my English and Dutch blogs, my social media, or find out how to get in touch and partner with my work.\n currently these are innactive as i work on finishing my schoolwork
+- welcome_body: Here you can read my English and Dutch blogs, check out my social media, or find out how to get in touch and partner with my work.\nCurrently these are inactive as I work on finishing my schoolwork.
 - currently_text: Currently: Finishing school before going on the next quest
 
 ### Category Labels
@@ -96,7 +96,7 @@
 - sponsor_modal_title: Partner with my mission work
 - sponsor_modal_intro: My work is made possible by generous friends, churches, and monthly partners. Thank you for considering standing with me!
 - iban_label: Bank / IBAN
-- org_label: Organization / Ref
+- org_label: Name / Ref
 - sponsor_donate_btn: Open Giving Page ↗
 - contact_modal_kicker: Say Hello
 - contact_modal_title: Get in touch
@@ -114,10 +114,10 @@
 ## Nederlands Text
 
 ### Intro & Welkomstbriefje
-- role: Questen volgen van God, M.A.W. zendeling
+- role: Quests volgen van God, m.a.w. zendeling
 - welcome_kicker: Welkom!
 - welcome_heading: Fijn dat je even langskomt op mijn plekje online.
-- welcome_body: Hier vind je mijn Nederlandse en Engelse blog, mijn sociale media, en alle info om contact op te nemen of mijn werk te steunen.\nmomenteel wat inactief om mijn studies af te werken
+- welcome_body: Hier vind je mijn Nederlandse en Engelse blog, mijn sociale media en alle info om contact op te nemen of mijn werk te steunen.\nMomenteel wat inactief om mijn studies af te werken.
 - currently_text: Nu bezig met: School afwerken voor ik op de volgende "quest" ga
 
 ### Categorie-labels
@@ -127,14 +127,14 @@
 
 ### Social Media
 - social_note_title: Korte video's & updates
-- social_note_body: Op mijn instagram neem ik je mee in het dag dagelijkse avontuur van Godelijke questen te proberen volgen, de reels worden ook herpost op YouTube & TikTok
+- social_note_body: Op mijn Instagram neem ik je mee in het dagdagelijkse avontuur om goddelijke quests te proberen volgen. De Reels worden ook opnieuw gedeeld op YouTube & TikTok.
 
 ### Meer-kaarten (Sponsor & Contact)
 - sponsor_badge: Steun
 - sponsor_title: Sponsor mij
 - sponsor_desc: Wil je mijn zendingswerk financieel of in gebed ondersteunen? Hier vind je alle gegevens.
 - sponsor_cta: Bekijk steuninfo →
-- contact_badge: Portkaart
+- contact_badge: Postkaart
 - contact_stamp: BE
 - contact_title: Contact
 - contact_desc: Heb je een vraag, wil je me uitnodigen om iets te delen, of gewoon even hallo zeggen?
@@ -145,7 +145,7 @@
 - sponsor_modal_title: Bouw mee aan mijn werk
 - sponsor_modal_intro: Mijn werk wordt mogelijk gemaakt door betrokken vrienden, kerken en vaste gevers. Super dankbaar voor iedereen die meedraagt!
 - iban_label: Bankrekening / IBAN
-- org_label: Organisatie / Omschrijving
+- org_label: Naam / Omschrijving
 - sponsor_donate_btn: Open Donatiepagina ↗
 - contact_modal_kicker: Hallo zeggen
 - contact_modal_title: Neem contact op
