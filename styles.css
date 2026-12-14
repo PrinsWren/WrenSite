@@ -627,7 +627,7 @@ body.is-loading .corkboard {
   height: var(--rule);
   display: flex;
   align-items: flex-end;
-  justify-content: space-between;
+  justify-content: flex-end;
   gap: 8px;
   padding-bottom: 3px;
 }
