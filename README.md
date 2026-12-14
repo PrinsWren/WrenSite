@@ -17,7 +17,7 @@ You don't need to touch any HTML, CSS, or JavaScript to update text, links, labe
 2. Go to **Settings → Pages → Build and deployment**:
    - Source: **Deploy from a branch**
    - Branch: `main` / `/ (root)`
-3. The included `CNAME` file sets the custom domain to `wren.be`. Point your DNS records to GitHub Pages and enable **Enforce HTTPS**.
+3. When you're ready to connect your custom domain (`wren.be`), enter `wren.be` under **Settings → Pages → Custom domain**, point your DNS records to GitHub Pages, and enable **Enforce HTTPS**.
 
 ## Local Preview
 Because browsers restrict `fetch('./config.md')` over `file://`, run a quick local server when testing changes to `config.md` locally:
