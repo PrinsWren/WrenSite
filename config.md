@@ -68,7 +68,7 @@
 - role: Following Quests from God aka missionary
 - welcome_kicker: Welcome!
 - welcome_heading: Glad you stopped by my corner of the web.
-- welcome_body: Here you can read my English and Dutch blogs, my social media, or find out how to get in touch and partner with my work.\ncurrently these are innactive as i work on finishing my schoolwork
+- welcome_body: Here you can read my English and Dutch blogs, my social media, or find out how to get in touch and partner with my work.\n currently these are innactive as i work on finishing my schoolwork
 - currently_text: Currently: Finishing school before going on the next quest
 
 ### Category Labels
@@ -114,7 +114,7 @@
 ## Nederlands Text
 
 ### Intro & Welkomstbriefje
-- role: Questen volgen van God, M.a.w. zendeling
+- role: Questen volgen van God, M.A.W. zendeling
 - welcome_kicker: Welkom!
 - welcome_heading: Fijn dat je even langskomt op mijn plekje online.
 - welcome_body: Hier vind je mijn Nederlandse en Engelse blog, mijn sociale media, en alle info om contact op te nemen of mijn werk te steunen.\nmomenteel wat inactief om mijn studies af te werken
