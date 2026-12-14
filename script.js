@@ -47,8 +47,9 @@ const DEFAULT_CONFIG = {
     blog_nl_title: "Blog [Nederlands]",
     blog_nl_desc: "Verhalen, gebedspunten en langere updates in het Nederlands.",
     blog_nl_cta: "Lees berichten →",
+    social_note_title: "Short videos & updates",
+    social_note_body: "I share photos and short videos on Instagram, and repost the videos to YouTube & TikTok.",
     instagram_badge: "Main",
-    instagram_desc: "Posts, photos & short videos (also reposted to YouTube & TikTok)",
     sponsor_badge: "Support",
     sponsor_title: "Sponsor me",
     sponsor_desc:
@@ -95,8 +96,9 @@ const DEFAULT_CONFIG = {
     blog_nl_title: "Blog [Nederlands]",
     blog_nl_desc: "Verhalen, gebedspunten en langere updates in het Nederlands.",
     blog_nl_cta: "Lees berichten →",
+    social_note_title: "Korte video's & updates",
+    social_note_body: "Ik deel foto's en korte video's op Instagram, en plaats de video's ook op YouTube & TikTok.",
     instagram_badge: "Hoofdkanaal",
-    instagram_desc: "Berichten, foto's & korte video's (ook op YouTube & TikTok)",
     sponsor_badge: "Steun",
     sponsor_title: "Sponsor mij",
     sponsor_desc:

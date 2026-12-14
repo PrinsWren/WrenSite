@@ -110,35 +110,45 @@
           <div class="tape-label" id="heading-socials" data-field="category_social">Social media</div>
 
           <div class="social-grid">
-            <!-- Instagram (Main): Larger Polaroid Card with info -->
-            <a href="#instagram" id="link-instagram" class="social-card mini-polaroid social-card--main tilt-slight-left" target="_blank" rel="noopener noreferrer">
-              <span class="pin pin--amber" aria-hidden="true"></span>
-              <div class="mini-polaroid-frame" aria-hidden="true">
-                <span class="social-icon social-icon--ig">
+            <!-- Left: Post-it Note explaining social media -->
+            <div class="social-postit tilt-left">
+              <span class="postit-tape" aria-hidden="true"></span>
+              <h2 class="postit-title" data-field="social_note_title">Short videos &amp; updates</h2>
+              <p class="postit-body" data-field="social_note_body">
+                I share photos and short videos on Instagram, and repost the videos to YouTube &amp; TikTok.
+              </p>
+            </div>
+
+            <!-- Middle: Instagram Featured Polaroid -->
+            <a href="#instagram" id="link-instagram" class="social-card ig-polaroid tilt-slight-right" target="_blank" rel="noopener noreferrer">
+              <span class="pin pin--amber pin--sm" aria-hidden="true"></span>
+              <div class="ig-viewfinder" aria-hidden="true">
+                <span class="vf-corner vf-tl"></span>
+                <span class="vf-corner vf-tr"></span>
+                <span class="vf-corner vf-bl"></span>
+                <span class="vf-corner vf-br"></span>
+                <span class="main-platform-badge" id="instagram-badge" data-field="instagram_badge">Main</span>
+                <span class="ig-emblem">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <rect x="2.5" y="2.5" width="19" height="19" rx="5"/>
                     <circle cx="12" cy="12" r="4.2"/>
                     <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
                   </svg>
                 </span>
-                <span class="main-platform-badge" id="instagram-badge" data-field="instagram_badge">Main</span>
               </div>
-              <div class="mini-polaroid-caption">
-                <div class="social-label-row">
-                  <h2 class="social-title social-title--lg">Instagram</h2>
-                  <span class="social-arrow" aria-hidden="true">↗</span>
-                </div>
-                <p class="social-desc" data-field="instagram_desc">Posts, photos &amp; short videos</p>
+              <div class="ig-caption">
+                <h2 class="social-title social-title--lg">Instagram</h2>
+                <span class="social-arrow" aria-hidden="true">↗</span>
               </div>
             </a>
 
-            <!-- Secondary Platform Tags: YouTube & TikTok -->
+            <!-- Right: Smaller YouTube & TikTok Tags -->
             <div class="social-secondary">
-              <!-- YouTube: Compact 35mm Filmstrip Tag -->
-              <a href="#youtube" id="link-youtube" class="social-card film-card tilt-slight-right" target="_blank" rel="noopener noreferrer">
+              <!-- YouTube: Compact Film-Edge Ticket Tag -->
+              <a href="#youtube" id="link-youtube" class="social-card yt-tag tilt-slight-left" target="_blank" rel="noopener noreferrer">
                 <span class="pin pin--red pin--sm" aria-hidden="true"></span>
-                <div class="film-sprockets" aria-hidden="true"></div>
-                <div class="film-inner">
+                <span class="yt-film-strip" aria-hidden="true"></span>
+                <div class="yt-body">
                   <span class="social-icon social-icon--yt social-icon--sm" aria-hidden="true">
                     <svg viewBox="0 0 24 24" fill="currentColor">
                       <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/>
@@ -147,13 +157,12 @@
                   <h2 class="social-title">YouTube</h2>
                   <span class="social-arrow" aria-hidden="true">↗</span>
                 </div>
-                <div class="film-sprockets" aria-hidden="true"></div>
               </a>
 
-              <!-- TikTok: Compact Risograph Tag -->
-              <a href="#tiktok" id="link-tiktok" class="social-card riso-card tilt-slight-left" target="_blank" rel="noopener noreferrer">
+              <!-- TikTok: Compact Duotone Sound Pass Tag -->
+              <a href="#tiktok" id="link-tiktok" class="social-card tt-tag tilt-slight-right" target="_blank" rel="noopener noreferrer">
                 <span class="pin pin--teal pin--sm" aria-hidden="true"></span>
-                <div class="riso-inner">
+                <div class="tt-body">
                   <span class="social-icon social-icon--tt social-icon--sm" aria-hidden="true">
                     <svg viewBox="0 0 24 24" fill="currentColor">
                       <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 0 0-.79-.05A6.34 6.34 0 0 0 3.15 15.3a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.73a8.28 8.28 0 0 0 4.77 1.52V6.8a4.85 4.85 0 0 1-1.01-.11z"/>

@@ -532,19 +532,57 @@ button:focus-visible {
   color: var(--ink);
 }
 
-/* --- Section 2: Social Media (Featured Instagram + Compact YouTube & TikTok Tags) --- */
+/* --- Section 2: Social Media (Post-it + Instagram Polaroid + Compact YT & TikTok Tags) --- */
 .social-grid {
   display: grid;
-  grid-template-columns: 1.55fr 1fr;
-  gap: 18px;
+  grid-template-columns: 1.15fr 1fr 0.95fr;
+  gap: 16px;
   align-items: stretch;
 }
 
-.social-secondary {
+/* Left: Classic Yellow Post-it Note */
+.social-postit {
+  position: relative;
+  background: linear-gradient(160deg, #fef08a 0%, #fde68a 75%, #fcd34d 100%);
+  padding: 24px 18px 18px;
+  border-radius: 2px 2px 14px 2px;
+  box-shadow:
+    0 8px 16px rgba(48, 28, 12, 0.2),
+    inset 0 -10px 18px rgba(180, 120, 12, 0.12);
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  gap: 14px;
+  justify-content: center;
+  gap: 8px;
+}
+
+/* Semi-transparent tape holding the Post-it */
+.postit-tape {
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-1.5deg);
+  width: 58px;
+  height: 18px;
+  background: rgba(255, 250, 235, 0.62);
+  border-left: 1px dashed rgba(139, 94, 54, 0.22);
+  border-right: 1px dashed rgba(139, 94, 54, 0.22);
+  box-shadow: 0 1px 3px rgba(48, 28, 12, 0.12);
+  pointer-events: none;
+}
+
+.postit-title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.08rem;
+  line-height: 1.25;
+  color: #3f2b0d;
+}
+
+.postit-body {
+  margin: 0;
+  font-size: 0.86rem;
+  line-height: 1.48;
+  color: #523b16;
 }
 
 .social-card {
@@ -553,117 +591,156 @@ button:focus-visible {
   flex-direction: column;
 }
 
-/* Instagram (Main): Larger Polaroid Card */
-.mini-polaroid {
+/* Middle: Instagram Instant-Photo Polaroid */
+.ig-polaroid {
   background: #ffffff;
   border-radius: 3px;
-  padding: 26px 14px 16px;
-  gap: 12px;
+  padding: 22px 12px 12px;
+  gap: 10px;
 }
 
-.mini-polaroid-frame {
+.ig-viewfinder {
   position: relative;
+  flex: 1;
+  min-height: 118px;
   border-radius: 2px;
-  padding: 20px 16px;
-  background: linear-gradient(135deg, #fde68a 0%, #fbcfe8 50%, #ddd6fe 100%);
-  border: 1px solid rgba(180, 110, 140, 0.25);
+  padding: 16px 14px 32px;
+  background: linear-gradient(135deg, #fde68a 0%, #f9a8d4 52%, #c4b5fd 100%);
+  border: 1px solid rgba(157, 23, 77, 0.16);
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 12px;
+  justify-content: center;
 }
 
+/* Camera Viewfinder Corner Brackets */
+.vf-corner {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  border-color: rgba(255, 255, 255, 0.78);
+  border-style: solid;
+  pointer-events: none;
+}
+.vf-tl { top: 8px; left: 8px; border-width: 2px 0 0 2px; }
+.vf-tr { top: 8px; right: 8px; border-width: 2px 2px 0 0; }
+.vf-bl { bottom: 8px; left: 8px; border-width: 0 0 2px 2px; }
+.vf-br { bottom: 8px; right: 8px; border-width: 0 2px 2px 0; }
+
 .main-platform-badge {
+  position: absolute;
+  bottom: 9px;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.68rem;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.05em;
   color: #831843;
-  background: rgba(255, 255, 255, 0.88);
-  padding: 3px 9px;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 2px 8px;
   border-radius: 999px;
-  box-shadow: 0 1px 4px rgba(131, 24, 67, 0.14);
+  box-shadow: 0 1px 4px rgba(131, 24, 67, 0.16);
 }
 
 .main-platform-badge[hidden] {
   display: none;
 }
 
-.mini-polaroid-caption {
+.ig-emblem {
+  width: 50px;
+  height: 50px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.88);
+  color: #c0266c;
   display: flex;
-  flex-direction: column;
-  gap: 4px;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 14px rgba(131, 24, 67, 0.2);
+}
+
+.ig-emblem svg {
+  width: 26px;
+  height: 26px;
+}
+
+.ig-caption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
   padding: 0 2px;
 }
 
-.social-desc {
-  margin: 0;
-  font-size: 0.86rem;
-  color: var(--ink-muted);
-  line-height: 1.4;
+/* Right: Stacked Smaller YouTube & TikTok Tags */
+.social-secondary {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
 }
 
-/* YouTube: Compact Horizontal 35mm Filmstrip Tag */
-.film-card {
-  background: #231f1e;
-  border-radius: 5px;
-  padding: 0;
-  overflow: hidden;
+/* YouTube: Mini 35mm Film-Edge Stub */
+.yt-tag {
   flex: 1;
-}
-
-.film-sprockets {
-  height: 10px;
-  background:
-    repeating-linear-gradient(
-      90deg,
-      #231f1e 0px,
-      #231f1e 7px,
-      #cfa87e 7px,
-      #cfa87e 14px,
-      #231f1e 14px,
-      #231f1e 21px
-    );
-  border-top: 2px solid #231f1e;
-  border-bottom: 2px solid #231f1e;
-}
-
-.film-inner {
-  flex: 1;
+  flex-direction: row;
   background: #fffaf7;
-  margin: 0 4px;
-  padding: 13px 14px;
-  border-radius: 2px;
+  border-radius: 5px;
+  overflow: hidden;
+  border: 1px solid rgba(35, 31, 30, 0.18);
+}
+
+.yt-film-strip {
+  width: 15px;
+  flex-shrink: 0;
+  background-color: #231f1e;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    #231f1e 0px,
+    #231f1e 5px,
+    #cfa87e 5px,
+    #cfa87e 11px,
+    #231f1e 11px,
+    #231f1e 16px
+  );
+  border-left: 3px solid #231f1e;
+  border-right: 3px solid #231f1e;
+}
+
+.yt-body {
+  flex: 1;
+  padding: 20px 13px 12px;
   display: flex;
   align-items: center;
-  gap: 11px;
+  gap: 10px;
 }
 
-/* TikTok: Compact Horizontal Risograph Tag */
-.riso-card {
-  background: #fdfcf9;
-  border-radius: 6px;
-  padding: 4px;
-  flex: 1;
-  background-image: linear-gradient(135deg, #2dd4bf 0%, #14b8a6 32%, #18181b 32%, #18181b 68%, #f43f5e 68%, #fb7185 100%);
-}
-
-.riso-inner {
+/* TikTok: Mini Duotone Sound Pass Tag */
+.tt-tag {
   flex: 1;
   background: #fcfbfa;
-  border-radius: 3px;
-  padding: 15px 14px;
+  border-radius: 5px;
+  overflow: hidden;
+  border-left: 5px solid #14b8a6;
+  border-right: 5px solid #f43f5e;
+  border-top: 1px solid rgba(24, 24, 27, 0.14);
+  border-bottom: 1px solid rgba(24, 24, 27, 0.14);
+}
+
+.tt-body {
+  flex: 1;
+  padding: 20px 12px 12px;
   display: flex;
   align-items: center;
-  gap: 11px;
+  gap: 10px;
 }
 
 .sound-bars {
   display: inline-flex;
   align-items: flex-end;
   gap: 2.5px;
-  height: 15px;
+  height: 14px;
   margin-left: auto;
 }
 
@@ -673,13 +750,13 @@ button:focus-visible {
 }
 
 .sound-bars span:nth-child(1) { height: 6px; background: #0d9488; }
-.sound-bars span:nth-child(2) { height: 14px; background: #18181b; }
+.sound-bars span:nth-child(2) { height: 13px; background: #18181b; }
 .sound-bars span:nth-child(3) { height: 9px; background: #e11d48; }
 
 .social-icon {
-  width: 40px;
-  height: 40px;
-  border-radius: 9px;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -687,45 +764,37 @@ button:focus-visible {
 }
 
 .social-icon--sm {
-  width: 32px;
-  height: 32px;
+  width: 30px;
+  height: 30px;
   border-radius: 7px;
 }
 
 .social-icon svg {
-  width: 20px;
-  height: 20px;
+  width: 18px;
+  height: 18px;
 }
 
 .social-icon--sm svg {
-  width: 17px;
-  height: 17px;
+  width: 16px;
+  height: 16px;
 }
 
 .social-icon--yt { background: #fee2e2; color: #dc2626; }
-.social-icon--ig { background: rgba(255, 255, 255, 0.92); color: #c0266c; box-shadow: 0 2px 6px rgba(157, 23, 77, 0.16); }
 .social-icon--tt { background: #18181b; color: #ffffff; }
-
-.social-label-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-}
 
 .social-title {
   margin: 0;
   font-family: var(--font-serif);
-  font-size: 1rem;
+  font-size: 0.98rem;
   font-weight: 700;
   color: var(--ink);
 }
 
 .social-title--lg {
-  font-size: 1.18rem;
+  font-size: 1.12rem;
 }
 
-.film-inner .social-arrow {
+.yt-body .social-arrow {
   margin-left: auto;
 }
 
