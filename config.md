@@ -3,7 +3,7 @@
 > Edit any value after the `:` and save (or commit on GitHub) to update your site.
 > Lines starting with `>` or `#` are notes/headings and are ignored by the site.
 > Use `\n` (or `<br>`, or indent the next line with 2 spaces) anywhere in a value to force a line break.
-> Leave optional fields blank after `:` to hide them (like `currently_text`, `iban`, or `giving_url`).
+> Leave optional fields blank after `:` to hide them (like `currently_text`, `verse_text`, `iban`, or `reference`).
 
 ---
 
@@ -14,9 +14,8 @@
 - photo: profile.jpg
 - photo_position: left
 
-> **Photo tip:** Upload your image into the `media/` folder (e.g. `media/profile.jpg`),
-> then write `- photo: profile.jpg` above (or paste an image URL).
-> Set `photo_position` to `left` or `right` to choose which side the Polaroid sits on.
+> Upload photos into the `media/` folder (e.g. `media/profile.jpg`) and put the filename in `photo:`.
+> `photo_position` accepts `left` or `right`. `default_language` accepts `auto`, `en`, or `nl`.
 
 ---
 
@@ -29,30 +28,9 @@
 
 ---
 
-## Sponsor Info
-- direct_link: false
-- giving_url:
-- iban: BE71 9050 6599 5369
-- name: Wiebren Prins
-- reference: gift
-
-> Set `direct_link: true` if you want clicking "Sponsor me" to open `giving_url` directly
-> instead of showing the support info popup.
-
----
-
-## Contact Info
-- direct_link: false
-- form_url:
-- email: Questing@wren.be
-
-> Set `direct_link: true` and fill in `form_url` if you want to link directly to an external form.
-
----
-
 ## Blog Cards
 > Shared across both English and Nederlands views (each card stays in its own language).
-> Set `language_tag_position` to `left` or `right` to choose where the ENGLISH / NEDERLANDS stamp sits.
+> `language_tag_position` accepts `left` or `right`.
 - language_tag_position: right
 - blog_en_stamp: English
 - blog_en_title: QuestingWren Blog
@@ -65,7 +43,36 @@
 
 ---
 
+## Sponsor Info
+- iban: BE71 9050 6599 5369
+- name: Wiebren Prins
+- reference: gift
+- direct_link: false
+- giving_url:
+
+> Optional: set `direct_link: true` and fill in `giving_url` if you ever want "Sponsor me"
+> to open an external giving page instead of showing the bank details popup.
+
+---
+
+## Contact Info
+- email: Questing@wren.be
+- stamp: BE
+- direct_link: false
+- form_url:
+
+> Optional: set `direct_link: true` and fill in `form_url` to link to an external contact form.
+
+---
+
 ## English Text
+
+### Page & Category Labels
+- page_title: wren.be — Noticeboard
+- category_blog: Blog
+- category_social: Social media
+- category_why: Why
+- category_more: More
 
 ### Intro & Welcome Note
 - role: Following quests from God (a.k.a. missionary)
@@ -74,15 +81,13 @@
 - welcome_body: Here you can read my English and Dutch blogs, check out my social media, or find out how to get in touch and partner with my work.\nCurrently these are inactive as I work on finishing my schoolwork.
 - currently_text: Currently: Finishing school before going on the next quest
 
-### Category Labels
-- category_blog: Blog
-- category_social: Social media
-- category_why: Why
-- category_more: More
-
 ### Social Media
 - social_note_title: Short videos & updates
 - social_note_body: On my Instagram, I take you along on the everyday adventure of becoming and being a missionary. The Reels are also reposted on YouTube & TikTok.
+
+### Why (Bible Page)
+- verse_text: How then will they call on him in whom they have not believed? And how are they to believe in him of whom they have never heard? And how are they to hear without someone preaching? And how are they to preach unless they are sent? As it is written, “How beautiful are the feet of those who preach the good news!”
+- verse_ref: Romans 10:14–15 (ESV)
 
 ### More Cards (Sponsor & Contact)
 - sponsor_badge: Support
@@ -90,7 +95,6 @@
 - sponsor_desc: Interested in supporting my mission work financially or through prayer? Find all the info here.
 - sponsor_cta: View support info →
 - contact_badge: Postcard
-- contact_stamp: BE
 - contact_title: Contact
 - contact_desc: Have a question, want to invite me to share, or just want to say hello? Send me a message.
 - contact_cta: Get in touch →
@@ -107,18 +111,22 @@
 - contact_modal_intro: Feel free to send an email anytime — whether you have questions, want updates, or just want to connect.
 - email_label: Email
 
-### Scripture Card
-- verse_text: How then will they call on him in whom they have not believed? And how are they to believe in him of whom they have never heard? And how are they to hear without someone preaching? And how are they to preach unless they are sent? As it is written, “How beautiful are the feet of those who preach the good news!”
-- verse_ref: Romans 10:14–15 (ESV)
-
-### Footer & Small UI
+### Footer & Buttons
 - footer_note: Thanks for visiting wren.be
 - copy_btn: Copy
 - copied_toast: Copied to clipboard!
+- close_label: Close
 
 ---
 
 ## Nederlands Text
+
+### Pagina & Categorie-labels
+- page_title: wren.be — Prikbord
+- category_blog: Blog
+- category_social: Social media
+- category_why: Waarom
+- category_more: Meer
 
 ### Intro & Welkomstbriefje
 - role: Quests volgen van God, m.a.w. zendeling
@@ -127,15 +135,13 @@
 - welcome_body: Hier vind je mijn Nederlandse en Engelse blog, mijn sociale media en alle info om contact op te nemen of mijn werk te steunen.\nMomenteel wat inactief om mijn studies af te werken.
 - currently_text: Nu bezig met: School afwerken voor ik op de volgende "quest" ga
 
-### Categorie-labels
-- category_blog: Blog
-- category_social: Social media
-- category_why: Waarom
-- category_more: Meer
-
 ### Social Media
 - social_note_title: Korte video's & updates
 - social_note_body: Op mijn Instagram neem ik je mee in het dagdagelijkse avontuur van zendeling worden en zijn. De Reels worden ook opnieuw gedeeld op YouTube & TikTok.
+
+### Waarom (Bijbelpagina)
+- verse_text: Hoe zullen zij dan Hem aanroepen in Wie zij niet geloven? En hoe zullen zij in Hem geloven van Wie zij niet gehoord hebben? En hoe zullen zij horen zonder iemand die predikt? En hoe zullen zij prediken, als zij niet gezonden worden? Zoals geschreven staat: Hoe lieflijk zijn de voeten van hen die vrede verkondigen, van hen die het goede verkondigen!
+- verse_ref: Romeinen 10:14–15 (HSV)
 
 ### Meer-kaarten (Sponsor & Contact)
 - sponsor_badge: Steun
@@ -143,10 +149,9 @@
 - sponsor_desc: Wil je mijn zendingswerk financieel of in gebed ondersteunen? Hier vind je alle gegevens.
 - sponsor_cta: Bekijk steuninfo →
 - contact_badge: Postkaart
-- contact_stamp: BE
 - contact_title: Contact
 - contact_desc: Heb je een vraag, wil je me uitnodigen om iets te delen, of gewoon even hallo zeggen?
-- contact_cta: Stuur een bericht →
+- contact_cta: Neem contact op →
 
 ### Pop-ups (Sponsor- & Contactgegevens)
 - sponsor_modal_kicker: Steun & Partnerschap
@@ -160,11 +165,8 @@
 - contact_modal_intro: Stuur gerust een mailtje — of je nu een vraag hebt, op de hoogte wilt blijven of gewoon even wilt bijpraten.
 - email_label: E-mail
 
-### Bijbeltekst-kaart
-- verse_text: Hoe zullen zij dan Hem aanroepen in Wie zij niet geloven? En hoe zullen zij in Hem geloven van Wie zij niet gehoord hebben? En hoe zullen zij horen zonder iemand die predikt? En hoe zullen zij prediken, als zij niet gezonden worden? Zoals geschreven staat: Hoe lieflijk zijn de voeten van hen die vrede verkondigen, van hen die het goede verkondigen!
-- verse_ref: Romeinen 10:14–15 (HSV)
-
 ### Voettekst & Knoppen
 - footer_note: Bedankt voor je bezoek aan wren.be
 - copy_btn: Kopieer
 - copied_toast: Gekopieerd!
+- close_label: Sluiten

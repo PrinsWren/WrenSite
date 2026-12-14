@@ -1,26 +1,38 @@
-# wren.be — Noticeboard Homepage
+# wren.be
 
-A lightweight, static noticeboard landing page for **wren.be**, powered by a single human-friendly **`config.md`** file and ready for **GitHub Pages** with zero build tools or dependencies.
+A tactile, handcrafted noticeboard homepage for **[wren.be](https://wren.be)** — built with plain HTML, CSS, and vanilla JavaScript, hosted on **GitHub Pages**, and driven by a single Markdown file ([`config.md`](./config.md)).
 
-## Editing Your Site (`config.md`)
-You don't need to touch any HTML, CSS, or JavaScript to update text, links, labels, or your profile photo—just edit **[`config.md`](./config.md)** (even directly in GitHub's web editor):
+## What's on the board
+- **Intro:** Polaroid portrait + welcome note with an optional live status pill and an `EN / NL` language switcher.
+- **Blog:** Ruled notebook cards for the English and Dutch blogs, with baseline-aligned text and auto-repeating spiral binder holes.
+- **Social media:** Pinned Post-it note alongside an Instagram Polaroid and compact YouTube & TikTok tags.
+- **Why / Waarom:** Highlighted Bible page card (Romans 10:14–15 in ESV & HSV).
+- **More:** Wax-sealed **Sponsor me** stationery card and Belgian airmail **Contact** postcard, each opening a popup with one-tap copy buttons.
 
-- **Profile & photo (`## Site & Profile`):** Upload images into the [`media/`](./media) folder (e.g. `media/profile.jpg`), set `photo: profile.jpg`, and choose `photo_position: left` or `right`.
-- **Links (`## Links`):** Update your English blog, Dutch blog, YouTube, Instagram, and TikTok URLs.
-- **Sponsor & Contact (`## Sponsor Info`, `## Contact Info`):** Update your IBAN, organization/reference, giving page URL, and email—or switch `direct_link: true` to open a URL directly instead of the info card.
-- **All labels & card copy (`## English Text`, `## Nederlands Text`):** Edit any category label (`category_blog`, `category_social`, `category_more`), card title, description, stamp, or button text in both languages.
+## Editing the site (`config.md`)
+All text, links, labels, and images are controlled from **[`config.md`](./config.md)** — you can edit it directly in GitHub's web editor without touching any code:
 
-> Tip: Leave optional fields blank (such as `currently_text`, `iban`, or `giving_url`) to hide them automatically.
+- **Profile & photo (`## Site & Profile`):** Upload images into [`media/`](./media) (e.g. `media/profile.jpg`), set `photo: profile.jpg`, and toggle `photo_position: left` or `right`.
+- **Links (`## Links`):** Update the URLs for both blogs, Instagram, YouTube, and TikTok.
+- **Blog cards (`## Blog Cards`):** Shared across EN & NL views; toggle `language_tag_position: left` or `right`.
+- **Sponsor & Contact (`## Sponsor Info`, `## Contact Info`):** Edit IBAN, Name, Reference, Email, and postcard stamp (`BE`).
+- **Bilingual copy (`## English Text`, `## Nederlands Text`):** Organized in the exact top-to-bottom order of the page.
+  - Use `\n`, `<br>`, or an indented next line to force a line break anywhere.
+  - Leave optional fields blank (`currently_text`, `verse_text`, `iban`, `reference`) to hide them automatically.
 
-## Publishing to GitHub Pages
-1. Push this folder to a GitHub repository on the `main` branch.
-2. Go to **Settings → Pages → Build and deployment**:
-   - Source: **Deploy from a branch**
-   - Branch: `main` / `/ (root)`
-3. When you're ready to connect your custom domain (`wren.be`), enter `wren.be` under **Settings → Pages → Custom domain**, point your DNS records to GitHub Pages, and enable **Enforce HTTPS**.
+## Files
+```text
+├── index.html      # Noticeboard markup & modals
+├── styles.css      # Studio wall, walnut frame, corkboard & tactile card styles
+├── script.js       # Markdown config parser, EN/NL switcher & copy-to-clipboard
+├── config.md       # Single source of truth for all site text & links
+├── favicon.svg     # Little wren tab icon
+├── CNAME           # Custom domain (wren.be)
+└── media/          # Local images (e.g. profile.jpg)
+```
 
-## Local Preview
-Because browsers restrict `fetch('./config.md')` over `file://`, run a quick local server when testing changes to `config.md` locally:
+## Local preview
+Browsers restrict `fetch('./config.md')` over `file://`, so run a quick local server when testing locally:
 ```bash
 python3 -m http.server 8000
 ```

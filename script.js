@@ -28,7 +28,8 @@ const DEFAULT_CONFIG = {
   contact_info: {
     direct_link: "false",
     form_url: "",
-    email: "hello@wren.be"
+    email: "Questing@wren.be",
+    stamp: "BE"
   },
   blog_cards: {
     language_tag_position: "right",
@@ -42,25 +43,25 @@ const DEFAULT_CONFIG = {
     blog_nl_cta: "Lees berichten →"
   },
   english_text: {
-    role: "Missionary · Stories & Videos",
+    page_title: "wren.be — Noticeboard",
+    role: "Following quests from God (a.k.a. missionary)",
     welcome_kicker: "Welcome!",
     welcome_heading: "Glad you stopped by my corner of the web.",
     welcome_body:
-      "Here you can read my English and Dutch blogs, catch occasional short videos, or find out how to get in touch and partner with my work.",
-    currently_text: "Currently: writing new updates & filming shorts",
+      "Here you can read my English and Dutch blogs, check out my social media, or find out how to get in touch and partner with my work.",
+    currently_text: "Currently: Finishing school before going on the next quest",
     category_blog: "Blog",
     category_social: "Social media",
     category_why: "Why",
     category_more: "More",
     social_note_title: "Short videos & updates",
-    social_note_body: "I share photos and short videos on Instagram, and repost the videos to YouTube & TikTok.",
+    social_note_body: "On my Instagram, I take you along on the everyday adventure of becoming and being a missionary. The Reels are also reposted on YouTube & TikTok.",
     sponsor_badge: "Support",
     sponsor_title: "Sponsor me",
     sponsor_desc:
       "Interested in supporting my mission work financially or through prayer? Find all the info here.",
     sponsor_cta: "View support info →",
     contact_badge: "Postcard",
-    contact_stamp: "BE",
     contact_title: "Contact",
     contact_desc:
       "Have a question, want to invite me to share, or just want to say hello? Send me a message.",
@@ -81,32 +82,33 @@ const DEFAULT_CONFIG = {
     verse_text: "How then will they call on him in whom they have not believed? And how are they to believe in him of whom they have never heard? And how are they to hear without someone preaching? And how are they to preach unless they are sent? As it is written, “How beautiful are the feet of those who preach the good news!”",
     verse_ref: "Romans 10:14–15 (ESV)",
     copy_btn: "Copy",
-    copied_toast: "Copied to clipboard!"
+    copied_toast: "Copied to clipboard!",
+    close_label: "Close"
   },
   nederlands_text: {
-    role: "Zendeling · Verhalen & Video's",
+    page_title: "wren.be — Prikbord",
+    role: "Quests volgen van God, m.a.w. zendeling",
     welcome_kicker: "Welkom!",
     welcome_heading: "Fijn dat je even langskomt op mijn plekje online.",
     welcome_body:
-      "Hier vind je mijn Nederlandse en Engelse blog, af en toe een korte video, en alle info om contact op te nemen of mijn werk te steunen.",
-    currently_text: "Nu bezig met: nieuwe updates schrijven & korte video's",
+      "Hier vind je mijn Nederlandse en Engelse blog, mijn sociale media en alle info om contact op te nemen of mijn werk te steunen.",
+    currently_text: "Nu bezig met: School afwerken voor ik op de volgende \"quest\" ga",
     category_blog: "Blog",
     category_social: "Social media",
     category_why: "Waarom",
     category_more: "Meer",
     social_note_title: "Korte video's & updates",
-    social_note_body: "Ik deel foto's en korte video's op Instagram, en plaats de video's ook op YouTube & TikTok.",
+    social_note_body: "Op mijn Instagram neem ik je mee in het dagdagelijkse avontuur van zendeling worden en zijn. De Reels worden ook opnieuw gedeeld op YouTube & TikTok.",
     sponsor_badge: "Steun",
     sponsor_title: "Sponsor mij",
     sponsor_desc:
       "Wil je mijn zendingswerk financieel of in gebed ondersteunen? Hier vind je alle gegevens.",
     sponsor_cta: "Bekijk steuninfo →",
-    contact_badge: "Ansichtkaart",
-    contact_stamp: "BE",
+    contact_badge: "Postkaart",
     contact_title: "Contact",
     contact_desc:
       "Heb je een vraag, wil je me uitnodigen om iets te delen, of gewoon even hallo zeggen?",
-    contact_cta: "Stuur een bericht →",
+    contact_cta: "Neem contact op →",
     footer_note: "Bedankt voor je bezoek aan wren.be",
     sponsor_modal_kicker: "Steun & Partnerschap",
     sponsor_modal_title: "Bouw mee aan mijn werk",
@@ -123,7 +125,8 @@ const DEFAULT_CONFIG = {
     verse_text: "Hoe zullen zij dan Hem aanroepen in Wie zij niet geloven? En hoe zullen zij in Hem geloven van Wie zij niet gehoord hebben? En hoe zullen zij horen zonder iemand die predikt? En hoe zullen zij prediken, als zij niet gezonden worden? Zoals geschreven staat: Hoe lieflijk zijn de voeten van hen die vrede verkondigen, van hen die het goede verkondigen!",
     verse_ref: "Romeinen 10:14–15 (HSV)",
     copy_btn: "Kopieer",
-    copied_toast: "Gekopieerd!"
+    copied_toast: "Gekopieerd!",
+    close_label: "Sluiten"
   }
 };
 
@@ -225,7 +228,6 @@ function applyProfileAndLinks() {
 
   if (site.domain) {
     document.getElementById("site-domain").textContent = site.domain;
-    document.title = site.domain + " — Noticeboard";
   }
 
   document.getElementById("profile-name").textContent = site.name || "Wren";
@@ -277,8 +279,12 @@ function applyProfileAndLinks() {
   refRow.hidden = !sponsorRef;
   infoBox.hidden = !sponsor.iban && !sponsorName && !sponsorRef;
 
-  // Contact modal details
+  // Contact modal & postcard stamp
   document.getElementById("contact-email").textContent = contact.email || "";
+  const stampEl = document.getElementById("contact-stamp");
+  if (stampEl) {
+    stampEl.textContent = contact.stamp || "BE";
+  }
 }
 
 function getTextDict(lang) {
@@ -291,6 +297,13 @@ function setLanguage(lang) {
   document.documentElement.lang = currentLang;
 
   const dict = getTextDict(currentLang);
+  if (dict.page_title) {
+    document.title = dict.page_title;
+  }
+  const modalCloseBtn = document.getElementById("modal-close");
+  if (modalCloseBtn && dict.close_label) {
+    modalCloseBtn.setAttribute("aria-label", dict.close_label);
+  }
   document.querySelectorAll("[data-field]").forEach((el) => {
     const key = el.dataset.field;
     if (Object.prototype.hasOwnProperty.call(dict, key)) {

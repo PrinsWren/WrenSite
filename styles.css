@@ -1184,13 +1184,6 @@ body.is-loading .corkboard {
   color: #6b4e2e;
 }
 
-.bible-page-num {
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.06em;
-  color: #8f7759;
-}
-
 /* Printed Bible verse with subtle warm dry-highlighter tint */
 .bible-text {
   margin: 0;
