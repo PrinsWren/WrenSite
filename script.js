@@ -1,0 +1,400 @@
+/* =========================================================
+   wren.be — Markdown Config Loader & Noticeboard Runtime
+   All editable text, links, and images live in config.md.
+   ========================================================= */
+
+const DEFAULT_CONFIG = {
+  site_profile: {
+    domain: "wren.be",
+    name: "Wren",
+    default_language: "auto",
+    photo: "",
+    photo_position: "left"
+  },
+  links: {
+    blog_en: "https://wren.be/en",
+    blog_nl: "https://wren.be/nl",
+    youtube: "https://youtube.com/@wren",
+    instagram: "https://instagram.com/wren",
+    tiktok: "https://tiktok.com/@wren"
+  },
+  sponsor_info: {
+    direct_link: "false",
+    giving_url: "https://example.com/give-to-wren",
+    iban: "BE00 0000 0000 0000",
+    organization: "Your Mission Organization · Ref: Wren"
+  },
+  contact_info: {
+    direct_link: "false",
+    form_url: "",
+    email: "hello@wren.be"
+  },
+  english_text: {
+    role: "Missionary · Stories & Videos",
+    welcome_kicker: "Welcome!",
+    welcome_heading: "Glad you stopped by my corner of the web.",
+    welcome_body:
+      "Here you can read my English and Dutch blogs, catch occasional short videos, or find out how to get in touch and partner with my work.",
+    currently_text: "Currently: writing new updates & filming shorts",
+    category_blog: "Blog",
+    category_social: "Social media",
+    category_more: "More",
+    blog_en_stamp: "English",
+    blog_en_title: "Blog [English]",
+    blog_en_desc: "Stories from the field, reflections, and longer updates in English.",
+    blog_en_cta: "Read posts →",
+    blog_nl_stamp: "Nederlands",
+    blog_nl_title: "Blog [Nederlands]",
+    blog_nl_desc: "Verhalen, gebedspunten en langere updates in het Nederlands.",
+    blog_nl_cta: "Lees berichten →",
+    youtube_tag: "REEL 01",
+    youtube_title: "YouTube",
+    youtube_desc: "Shorts & occasional videos",
+    instagram_tag: "35MM",
+    instagram_title: "Instagram",
+    instagram_desc: "Reels, photos & everyday life",
+    tiktok_title: "TikTok",
+    tiktok_desc: "Quick clips & reflections",
+    sponsor_badge: "Support",
+    sponsor_title: "Sponsor me",
+    sponsor_desc:
+      "Interested in supporting my mission work financially or through prayer? Find all the info here.",
+    sponsor_cta: "View support info →",
+    contact_badge: "Postcard",
+    contact_stamp: "BE",
+    contact_title: "Contact",
+    contact_desc:
+      "Have a question, want to invite me to share, or just want to say hello? Send me a message.",
+    contact_cta: "Get in touch →",
+    footer_note: "Thanks for visiting wren.be",
+    sponsor_modal_kicker: "Support & Partnership",
+    sponsor_modal_title: "Partner with my mission work",
+    sponsor_modal_intro:
+      "My work is made possible by generous friends, churches, and monthly partners. Thank you for considering standing with me!",
+    iban_label: "Bank / IBAN",
+    org_label: "Organization / Ref",
+    sponsor_donate_btn: "Open Giving Page ↗",
+    contact_modal_kicker: "Say Hello",
+    contact_modal_title: "Get in touch",
+    contact_modal_intro:
+      "Feel free to send an email anytime — whether you have questions, want updates, or just want to connect.",
+    email_label: "Email",
+    send_email_btn: "Open Email App →",
+    copy_btn: "Copy",
+    copied_toast: "Copied to clipboard!"
+  },
+  nederlands_text: {
+    role: "Zendeling · Verhalen & Video's",
+    welcome_kicker: "Welkom!",
+    welcome_heading: "Fijn dat je even langskomt op mijn plekje online.",
+    welcome_body:
+      "Hier vind je mijn Nederlandse en Engelse blog, af en toe een korte video, en alle info om contact op te nemen of mijn werk te steunen.",
+    currently_text: "Nu bezig met: nieuwe updates schrijven & korte video's",
+    category_blog: "Blog",
+    category_social: "Social media",
+    category_more: "Meer",
+    blog_en_stamp: "English",
+    blog_en_title: "Blog [English]",
+    blog_en_desc: "Stories from the field, reflections, and longer updates in English.",
+    blog_en_cta: "Read posts →",
+    blog_nl_stamp: "Nederlands",
+    blog_nl_title: "Blog [Nederlands]",
+    blog_nl_desc: "Verhalen, gebedspunten en langere updates in het Nederlands.",
+    blog_nl_cta: "Lees berichten →",
+    youtube_tag: "REEL 01",
+    youtube_title: "YouTube",
+    youtube_desc: "Shorts & af en toe een video",
+    instagram_tag: "35MM",
+    instagram_title: "Instagram",
+    instagram_desc: "Reels, foto's & dagelijks leven",
+    tiktok_title: "TikTok",
+    tiktok_desc: "Korte clips & gedachten",
+    sponsor_badge: "Steun",
+    sponsor_title: "Sponsor mij",
+    sponsor_desc:
+      "Wil je mijn zendingswerk financieel of in gebed ondersteunen? Hier vind je alle gegevens.",
+    sponsor_cta: "Bekijk steuninfo →",
+    contact_badge: "Ansichtkaart",
+    contact_stamp: "BE",
+    contact_title: "Contact",
+    contact_desc:
+      "Heb je een vraag, wil je me uitnodigen om iets te delen, of gewoon even hallo zeggen?",
+    contact_cta: "Stuur een bericht →",
+    footer_note: "Bedankt voor je bezoek aan wren.be",
+    sponsor_modal_kicker: "Steun & Partnerschap",
+    sponsor_modal_title: "Bouw mee aan mijn werk",
+    sponsor_modal_intro:
+      "Mijn werk wordt mogelijk gemaakt door betrokken vrienden, kerken en vaste gevers. Super dankbaar voor iedereen die meedraagt!",
+    iban_label: "Bankrekening / IBAN",
+    org_label: "Organisatie / Omschrijving",
+    sponsor_donate_btn: "Open Donatiepagina ↗",
+    contact_modal_kicker: "Hallo zeggen",
+    contact_modal_title: "Neem contact op",
+    contact_modal_intro:
+      "Stuur gerust een mailtje — of je nu een vraag hebt, op de hoogte wilt blijven of gewoon even wilt bijpraten.",
+    email_label: "E-mail",
+    send_email_btn: "Open Mail-app →",
+    copy_btn: "Kopieer",
+    copied_toast: "Gekopieerd!"
+  }
+};
+
+/* --- Simple Markdown Config Parser --- */
+function parseConfigMarkdown(mdText) {
+  const parsed = {};
+  let currentSection = null;
+
+  for (const rawLine of mdText.split(/\r?\n/)) {
+    const line = rawLine.trim();
+    if (!line || line.startsWith(">") || line.startsWith("<!--")) continue;
+
+    const headingMatch = line.match(/^##\s+(.+)$/);
+    if (headingMatch) {
+      currentSection = headingMatch[1]
+        .trim()
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, "_")
+        .replace(/^_|_$/g, "");
+      if (!parsed[currentSection]) parsed[currentSection] = {};
+      continue;
+    }
+
+    if (!currentSection || line.startsWith("#")) continue;
+
+    const cleaned = line.replace(/^[-*]\s+/, "");
+    const colonIdx = cleaned.indexOf(":");
+    if (colonIdx === -1) continue;
+
+    const key = cleaned
+      .slice(0, colonIdx)
+      .trim()
+      .toLowerCase()
+      .replace(/[^a-z0-9_]+/g, "_");
+    const value = cleaned.slice(colonIdx + 1).trim();
+    if (key) {
+      parsed[currentSection][key] = value;
+    }
+  }
+
+  return parsed;
+}
+
+function mergeConfig(base, overrides) {
+  const merged = {};
+  const sections = new Set([...Object.keys(base), ...Object.keys(overrides)]);
+  for (const sec of sections) {
+    merged[sec] = { ...(base[sec] || {}), ...(overrides[sec] || {}) };
+  }
+  return merged;
+}
+
+function isTrue(val) {
+  return String(val || "").toLowerCase() === "true";
+}
+
+/* --- Runtime State --- */
+let config = mergeConfig(DEFAULT_CONFIG, {});
+let currentLang = "en";
+const defaultPhotoMarkup = document.getElementById("profile-photo").innerHTML;
+
+function applyProfileAndLinks() {
+  const site = config.site_profile;
+  const links = config.links;
+  const sponsor = config.sponsor_info;
+  const contact = config.contact_info;
+
+  if (site.domain) {
+    document.getElementById("site-domain").textContent = site.domain;
+    document.title = site.domain + " — Noticeboard";
+  }
+
+  document.getElementById("profile-name").textContent = site.name || "Wren";
+
+  // Photo & left/right placement
+  const introRow = document.getElementById("intro-row");
+  introRow.classList.toggle(
+    "intro-row--photo-right",
+    String(site.photo_position || "left").toLowerCase() === "right"
+  );
+
+  const photoEl = document.getElementById("profile-photo");
+  if (site.photo) {
+    photoEl.innerHTML = "";
+    const img = document.createElement("img");
+    img.src = site.photo;
+    img.alt = site.name || "Profile photo";
+    photoEl.appendChild(img);
+  } else {
+    photoEl.innerHTML = defaultPhotoMarkup;
+  }
+
+  // External links
+  document.getElementById("link-blog-en").href = links.blog_en || "#";
+  document.getElementById("link-blog-nl").href = links.blog_nl || "#";
+  document.getElementById("link-youtube").href = links.youtube || "#";
+  document.getElementById("link-instagram").href = links.instagram || "#";
+  document.getElementById("link-tiktok").href = links.tiktok || "#";
+
+  // Sponsor modal details
+  const ibanRow = document.getElementById("sponsor-iban-row");
+  const orgRow = document.getElementById("sponsor-org-row");
+  const infoBox = document.getElementById("sponsor-info-box");
+  document.getElementById("sponsor-iban").textContent = sponsor.iban || "";
+  document.getElementById("sponsor-org").textContent = sponsor.organization || "";
+  ibanRow.hidden = !sponsor.iban;
+  orgRow.hidden = !sponsor.organization;
+  infoBox.hidden = !sponsor.iban && !sponsor.organization;
+
+  const sponsorLink = document.getElementById("sponsor-external-link");
+  if (sponsor.giving_url) {
+    sponsorLink.href = sponsor.giving_url;
+    sponsorLink.hidden = false;
+  } else {
+    sponsorLink.hidden = true;
+  }
+
+  // Contact modal details
+  const email = contact.email || "";
+  document.getElementById("contact-email").textContent = email;
+  document.getElementById("contact-mailto-link").href = email ? "mailto:" + email : "#";
+}
+
+function getTextDict(lang) {
+  return lang === "nl" ? config.nederlands_text : config.english_text;
+}
+
+function setLanguage(lang) {
+  currentLang = lang === "nl" ? "nl" : "en";
+  document.documentElement.lang = currentLang;
+
+  const dict = getTextDict(currentLang);
+  document.querySelectorAll("[data-field]").forEach((el) => {
+    const key = el.dataset.field;
+    if (Object.prototype.hasOwnProperty.call(dict, key)) {
+      el.textContent = dict[key];
+    }
+  });
+
+  // Hide optional "currently" pill if left empty in config.md
+  const currentlyPill = document.getElementById("currently-pill");
+  if (currentlyPill) {
+    currentlyPill.hidden = !dict.currently_text;
+  }
+
+  document.querySelectorAll(".lang-btn").forEach((btn) => {
+    const active = btn.dataset.lang === currentLang;
+    btn.classList.toggle("is-active", active);
+    btn.setAttribute("aria-pressed", String(active));
+  });
+
+  try {
+    localStorage.setItem("wren_lang", currentLang);
+  } catch (_) {}
+}
+
+/* --- Modals --- */
+const backdrop = document.getElementById("modal-backdrop");
+const modalSponsor = document.getElementById("modal-sponsor");
+const modalContact = document.getElementById("modal-contact");
+
+function openModal(kind) {
+  modalSponsor.hidden = kind !== "sponsor";
+  modalContact.hidden = kind !== "contact";
+  document
+    .getElementById("modal-sheet")
+    .setAttribute(
+      "aria-labelledby",
+      kind === "sponsor" ? "modal-title-sponsor" : "modal-title-contact"
+    );
+  backdrop.hidden = false;
+  document.getElementById("modal-close").focus();
+}
+
+function closeModal() {
+  backdrop.hidden = true;
+}
+
+document.getElementById("btn-sponsor").addEventListener("click", () => {
+  const s = config.sponsor_info;
+  if (isTrue(s.direct_link) && s.giving_url) {
+    window.open(s.giving_url, "_blank", "noopener,noreferrer");
+  } else {
+    openModal("sponsor");
+  }
+});
+
+document.getElementById("btn-contact").addEventListener("click", () => {
+  const c = config.contact_info;
+  if (isTrue(c.direct_link) && c.form_url) {
+    window.open(c.form_url, "_blank", "noopener,noreferrer");
+  } else {
+    openModal("contact");
+  }
+});
+
+document.getElementById("modal-close").addEventListener("click", closeModal);
+backdrop.addEventListener("click", (e) => {
+  if (e.target === backdrop) closeModal();
+});
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && !backdrop.hidden) closeModal();
+});
+
+/* --- Copy Buttons & Toast --- */
+let toastTimer;
+function showToast(msg) {
+  const toast = document.getElementById("toast");
+  toast.textContent = msg;
+  toast.classList.add("is-visible");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toast.classList.remove("is-visible"), 2000);
+}
+
+document.querySelectorAll(".copy-btn").forEach((btn) => {
+  btn.addEventListener("click", async () => {
+    const target = document.getElementById(btn.dataset.copyTarget);
+    if (!target) return;
+    const text = target.textContent.trim();
+    const dict = getTextDict(currentLang);
+    try {
+      await navigator.clipboard.writeText(text);
+      showToast(dict.copied_toast || "Copied!");
+    } catch (_) {
+      showToast(text);
+    }
+  });
+});
+
+/* --- Language Switcher --- */
+document.querySelectorAll(".lang-btn").forEach((btn) => {
+  btn.addEventListener("click", () => setLanguage(btn.dataset.lang));
+});
+
+function detectInitialLanguage() {
+  const pref = String(config.site_profile.default_language || "auto").toLowerCase();
+  try {
+    const saved = localStorage.getItem("wren_lang");
+    if (saved === "en" || saved === "nl") return saved;
+  } catch (_) {}
+  if (pref === "en" || pref === "nl") return pref;
+  const navLang = (navigator.language || "en").toLowerCase();
+  return navLang.startsWith("nl") ? "nl" : "en";
+}
+
+/* --- Load config.md and Render --- */
+async function init() {
+  try {
+    const res = await fetch("./config.md", { cache: "no-cache" });
+    if (res.ok) {
+      const mdText = await res.text();
+      config = mergeConfig(DEFAULT_CONFIG, parseConfigMarkdown(mdText));
+    }
+  } catch (_) {
+    // Falls back cleanly to DEFAULT_CONFIG when opened directly via file://
+  }
+
+  applyProfileAndLinks();
+  setLanguage(detectInitialLanguage());
+}
+
+init();

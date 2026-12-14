@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>wren.be — Noticeboard</title>
+  <meta name="description" content="Wren's noticeboard: English & Dutch blog, short-form videos on YouTube, Instagram & TikTok, plus support and contact info." />
+  <meta property="og:title" content="wren.be" />
+  <meta property="og:description" content="Stories, short videos, updates & ways to connect or support." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://wren.be" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%237c5330'/><circle cx='16' cy='10' r='4' fill='%23dc2626'/><path d='M9 14h14v12H9z' fill='%23fdf8ee' rx='1'/></svg>" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="wall">
+    <main class="board-frame" aria-label="Noticeboard">
+      <div class="corkboard">
+
+        <!-- Top Bar: Domain Plaque + Language Toggle Tag -->
+        <div class="board-topbar">
+          <div class="wood-plaque">
+            <span class="plaque-nail" aria-hidden="true"></span>
+            <span class="plaque-text" id="site-domain">wren.be</span>
+            <span class="plaque-nail" aria-hidden="true"></span>
+          </div>
+
+          <div class="lang-tag" role="group" aria-label="Board language">
+            <span class="pin pin--brass pin--sm" aria-hidden="true"></span>
+            <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+            <span class="lang-sep" aria-hidden="true">/</span>
+            <button type="button" class="lang-btn" data-lang="nl" aria-pressed="false">NL</button>
+          </div>
+        </div>
+
+        <!-- Intro Row: Polaroid Profile + Welcome Note -->
+        <header class="intro-row" id="intro-row">
+          <div class="polaroid-card tilt-left">
+            <span class="pin pin--red" aria-hidden="true"></span>
+            <div class="polaroid-photo" id="profile-photo">
+              <svg class="wren-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <circle cx="32" cy="32" r="28" fill="#efe4d2" />
+                <path d="M47 22.5c-2.2.8-4 .6-5.5.1-1.5-2.6-4.3-4.3-7.6-4.3-4.9 0-8.9 4-8.9 8.9 0 .6.1 1.2.2 1.7-6.1.4-11.2 4.2-13.5 9.7-.4.9.4 1.9 1.4 1.7 3-.6 5.9-.5 8.1.4-2 2-4.7 3.2-7.8 3.6-1.1.1-1.3 1.7-.2 2.1 3.4 1.2 7.2 1.5 11.2.8 9.2-1.6 16-9.3 16.5-18.6 1.8-1.2 4-3 6.7-4.4 1-.5.6-2-.6-1.7z" fill="#6b4a2f"/>
+                <circle cx="38" cy="24.5" r="1.4" fill="#fdf8ee"/>
+              </svg>
+            </div>
+            <div class="polaroid-caption">
+              <strong id="profile-name">Wren</strong>
+              <span data-field="role">Missionary · Stories &amp; Videos</span>
+            </div>
+          </div>
+
+          <div class="welcome-note tilt-right">
+            <span class="pin pin--amber" aria-hidden="true"></span>
+            <p class="note-kicker" data-field="welcome_kicker">Welcome!</p>
+            <h1 class="note-heading" data-field="welcome_heading">
+              Glad you stopped by my corner of the web.
+            </h1>
+            <p class="note-body" data-field="welcome_body">
+              Here you can read my English and Dutch blogs, catch occasional short videos, or find out how to get in touch and partner with my work.
+            </p>
+            <div class="currently-pill" id="currently-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span data-field="currently_text">Currently: writing new updates &amp; filming shorts</span>
+            </div>
+          </div>
+        </header>
+
+        <!-- Section 1: Blog -->
+        <section class="board-section" aria-labelledby="heading-blogs">
+          <div class="tape-label" id="heading-blogs" data-field="category_blog">Blog</div>
+
+          <div class="blog-grid">
+            <a href="#blog-en" id="link-blog-en" class="paper-card notebook-card notebook-card--en tilt-slight-left" target="_blank" rel="noopener noreferrer">
+              <span class="pin pin--terracotta" aria-hidden="true"></span>
+              <span class="notebook-holes" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+              <div class="notebook-body">
+                <div class="card-top">
+                  <span class="ink-stamp ink-stamp--en" data-field="blog_en_stamp">English</span>
+                  <span class="card-arrow" aria-hidden="true">↗</span>
+                </div>
+                <h2 class="card-title" data-field="blog_en_title">Blog [English]</h2>
+                <p class="card-desc" data-field="blog_en_desc">
+                  Stories from the field, reflections, and longer updates in English.
+                </p>
+                <span class="card-cta" data-field="blog_en_cta">Read posts →</span>
+              </div>
+            </a>
+
+            <a href="#blog-nl" id="link-blog-nl" class="paper-card notebook-card notebook-card--nl tilt-slight-right" target="_blank" rel="noopener noreferrer">
+              <span class="pin pin--blue" aria-hidden="true"></span>
+              <span class="notebook-holes" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+              <div class="notebook-body">
+                <div class="card-top">
+                  <span class="ink-stamp ink-stamp--nl" data-field="blog_nl_stamp">Nederlands</span>
+                  <span class="card-arrow" aria-hidden="true">↗</span>
+                </div>
+                <h2 class="card-title" data-field="blog_nl_title">Blog [Nederlands]</h2>
+                <p class="card-desc" data-field="blog_nl_desc">
+                  Verhalen, gebedspunten en langere updates in het Nederlands.
+                </p>
+                <span class="card-cta" data-field="blog_nl_cta">Lees berichten →</span>
+              </div>
+            </a>
+          </div>
+        </section>
+
+        <!-- Section 2: Social media -->
+        <section class="board-section" aria-labelledby="heading-socials">
+          <div class="tape-label" id="heading-socials" data-field="category_social">Social media</div>
+
+          <div class="social-grid">
+            <!-- YouTube: 35mm Filmstrip -->
+            <a href="#youtube" id="link-youtube" class="social-card film-card tilt-slight-right" target="_blank" rel="noopener noreferrer">
+              <span class="pin pin--red pin--sm" aria-hidden="true"></span>
+              <div class="film-sprockets" aria-hidden="true"></div>
+              <div class="film-inner">
+                <div class="film-head">
+                  <span class="social-icon social-icon--yt" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/>
+                    </svg>
+                  </span>
+                  <span class="film-tag" data-field="youtube_tag">REEL 01</span>
+                </div>
+                <h2 class="social-title" data-field="youtube_title">YouTube</h2>
+                <p class="social-desc" data-field="youtube_desc">Shorts &amp; occasional videos</p>
+              </div>
+              <div class="film-sprockets" aria-hidden="true"></div>
+            </a>
+
+            <!-- Instagram: Mini Polaroid -->
+            <a href="#instagram" id="link-instagram" class="social-card mini-polaroid tilt-slight-left" target="_blank" rel="noopener noreferrer">
+              <span class="pin pin--amber pin--sm" aria-hidden="true"></span>
+              <div class="mini-polaroid-frame" aria-hidden="true">
+                <span class="social-icon social-icon--ig">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2.5" y="2.5" width="19" height="19" rx="5"/>
+                    <circle cx="12" cy="12" r="4.2"/>
+                    <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+                  </svg>
+                </span>
+                <span class="mini-polaroid-date" data-field="instagram_tag">35MM</span>
+              </div>
+              <div class="mini-polaroid-caption">
+                <h2 class="social-title" data-field="instagram_title">Instagram</h2>
+                <p class="social-desc" data-field="instagram_desc">Reels, photos &amp; everyday life</p>
+              </div>
+            </a>
+
+            <!-- TikTok: Risograph Sound-Clip -->
+            <a href="#tiktok" id="link-tiktok" class="social-card riso-card tilt-slight-right" target="_blank" rel="noopener noreferrer">
+              <span class="pin pin--teal pin--sm" aria-hidden="true"></span>
+              <div class="riso-inner">
+                <div class="riso-top">
+                  <span class="social-icon social-icon--tt" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 0 0-.79-.05A6.34 6.34 0 0 0 3.15 15.3a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.73a8.28 8.28 0 0 0 4.77 1.52V6.8a4.85 4.85 0 0 1-1.01-.11z"/>
+                    </svg>
+                  </span>
+                  <span class="sound-bars" aria-hidden="true">
+                    <span></span><span></span><span></span><span></span>
+                  </span>
+                </div>
+                <h2 class="social-title" data-field="tiktok_title">TikTok</h2>
+                <p class="social-desc" data-field="tiktok_desc">Quick clips &amp; reflections</p>
+              </div>
+            </a>
+          </div>
+        </section>
+
+        <!-- Section 3: More -->
+        <section class="board-section" aria-labelledby="heading-connect">
+          <div class="tape-label" id="heading-connect" data-field="category_more">More</div>
+
+          <div class="connect-grid">
+            <!-- Sponsor Me: Fine Stationery + Wax Seal -->
+            <button type="button" id="btn-sponsor" class="paper-card sponsor-card tilt-slight-left">
+              <span class="pin pin--gold" aria-hidden="true"></span>
+              <div class="sponsor-inner">
+                <div class="card-top">
+                  <span class="sponsor-badge" data-field="sponsor_badge">Support</span>
+                  <span class="wax-seal" aria-hidden="true">
+                    <svg viewBox="0 0 20 20" fill="currentColor">
+                      <path d="M9.653 16.915l-.005-.003-.019-.01a20.759 20.759 0 0 1-1.162-.682 22.045 22.045 0 0 1-2.582-1.9C4.045 12.733 2 10.352 2 7.5a4.5 4.5 0 0 1 8-2.828A4.5 4.5 0 0 1 18 7.5c0 2.852-2.044 5.233-3.885 6.82a22.049 22.049 0 0 1-3.744 2.582l-.019.01-.005.003h-.002a.723.723 0 0 1-.692 0h-.002z"/>
+                    </svg>
+                  </span>
+                </div>
+                <h2 class="card-title" data-field="sponsor_title">Sponsor me</h2>
+                <p class="card-desc" data-field="sponsor_desc">
+                  Interested in supporting my mission work financially or through prayer? Find all the info here.
+                </p>
+                <span class="card-cta" data-field="sponsor_cta">View support info →</span>
+              </div>
+            </button>
+
+            <!-- Contact: Airmail Postcard -->
+            <button type="button" id="btn-contact" class="paper-card postcard-card tilt-slight-right">
+              <span class="pin pin--green" aria-hidden="true"></span>
+              <div class="postcard-inner">
+                <div class="card-top">
+                  <span class="airmail-badge" data-field="contact_badge">Postcard</span>
+                  <span class="postage-stamp" data-field="contact_stamp" aria-hidden="true">BE</span>
+                </div>
+                <h2 class="card-title" data-field="contact_title">Contact</h2>
+                <p class="card-desc" data-field="contact_desc">
+                  Have a question, want to invite me to share, or just want to say hello? Send me a message.
+                </p>
+                <span class="card-cta" data-field="contact_cta">Get in touch →</span>
+              </div>
+            </button>
+          </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="board-footer">
+          <span data-field="footer_note">Thanks for visiting wren.be</span>
+        </footer>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- Modal for Sponsor Info / Contact Details -->
+  <div id="modal-backdrop" class="modal-backdrop" hidden>
+    <div id="modal-sheet" class="modal-sheet" role="dialog" aria-modal="true" aria-labelledby="modal-title-sponsor">
+      <button type="button" id="modal-close" class="modal-close" aria-label="Close">✕</button>
+
+      <!-- Sponsor Content -->
+      <div id="modal-sponsor" hidden>
+        <span class="modal-kicker" data-field="sponsor_modal_kicker">Support &amp; Partnership</span>
+        <h2 id="modal-title-sponsor" class="modal-title" data-field="sponsor_modal_title">Partner with my mission work</h2>
+        <p class="modal-text" data-field="sponsor_modal_intro">
+          My work is made possible by generous friends, churches, and monthly partners. Thank you for considering standing with me!
+        </p>
+
+        <div class="info-box" id="sponsor-info-box">
+          <div class="info-row" id="sponsor-iban-row">
+            <span class="info-label" data-field="iban_label">Bank / IBAN</span>
+            <div class="info-value-wrap">
+              <code id="sponsor-iban">BE00 0000 0000 0000</code>
+              <button type="button" class="copy-btn" data-copy-target="sponsor-iban" data-field="copy_btn">Copy</button>
+            </div>
+          </div>
+          <div class="info-row" id="sponsor-org-row">
+            <span class="info-label" data-field="org_label">Organization / Ref</span>
+            <span id="sponsor-org" class="info-value">Your Mission Organization · Ref: Wren</span>
+          </div>
+        </div>
+
+        <div class="modal-actions">
+          <a id="sponsor-external-link" href="#sponsor-link" target="_blank" rel="noopener noreferrer" class="primary-btn" data-field="sponsor_donate_btn">
+            Open Giving Page ↗
+          </a>
+        </div>
+      </div>
+
+      <!-- Contact Content -->
+      <div id="modal-contact" hidden>
+        <span class="modal-kicker" data-field="contact_modal_kicker">Say Hello</span>
+        <h2 id="modal-title-contact" class="modal-title" data-field="contact_modal_title">Get in touch</h2>
+        <p class="modal-text" data-field="contact_modal_intro">
+          Feel free to send an email anytime — whether you have questions, want updates, or just want to connect.
+        </p>
+
+        <div class="info-box">
+          <div class="info-row">
+            <span class="info-label" data-field="email_label">Email</span>
+            <div class="info-value-wrap">
+              <code id="contact-email">hello@wren.be</code>
+              <button type="button" class="copy-btn" data-copy-target="contact-email" data-field="copy_btn">Copy</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal-actions">
+          <a id="contact-mailto-link" href="mailto:hello@wren.be" class="primary-btn" data-field="send_email_btn">
+            Open Email App →
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
