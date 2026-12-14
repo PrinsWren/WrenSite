@@ -10,7 +10,7 @@
 - domain: wren.be
 - name: Wren
 - default_language: auto
-- photo:
+- photo: profile.jpg
 - photo_position: left
 
 > **Photo tip:** Upload your image into the `media/` folder (e.g. `media/profile.jpg`),
