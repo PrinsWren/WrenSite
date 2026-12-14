@@ -44,7 +44,7 @@ const DEFAULT_CONFIG = {
   },
   english_text: {
     page_title: "wren.be — Noticeboard",
-    role: "Following quests from God (a.k.a. missionary)",
+    role: "Following quests from God\\n(a.k.a. missionary)",
     welcome_kicker: "Welcome!",
     welcome_heading: "Glad you stopped by my corner of the web.",
     welcome_body:
@@ -87,7 +87,7 @@ const DEFAULT_CONFIG = {
   },
   nederlands_text: {
     page_title: "wren.be — Prikbord",
-    role: "Quests volgen van God, m.a.w. zendeling",
+    role: "Quests volgen van God\\n(m.a.w. zendeling)",
     welcome_kicker: "Welkom!",
     welcome_heading: "Fijn dat je even langskomt op mijn plekje online.",
     welcome_body:

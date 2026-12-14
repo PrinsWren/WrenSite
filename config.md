@@ -75,7 +75,7 @@
 - category_more: More
 
 ### Intro & Welcome Note
-- role: Following quests from God (a.k.a. missionary)
+- role: Following quests from God\n(a.k.a. missionary)
 - welcome_kicker: Welcome!
 - welcome_heading: Glad you stopped by my corner of the web.
 - welcome_body: Here you can read my English and Dutch blogs, check out my social media, or find out how to get in touch and partner with my work.\nCurrently these are inactive as I work on finishing my schoolwork.
@@ -129,7 +129,7 @@
 - category_more: Meer
 
 ### Intro & Welkomstbriefje
-- role: Quests volgen van God, m.a.w. zendeling
+- role: Quests volgen van God\n(m.a.w. zendeling)
 - welcome_kicker: Welkom!
 - welcome_heading: Fijn dat je even langskomt op mijn plekje online.
 - welcome_body: Hier vind je mijn Nederlandse en Engelse blog, mijn sociale media en alle info om contact op te nemen of mijn werk te steunen.\nMomenteel wat inactief om mijn studies af te werken.
