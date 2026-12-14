@@ -1097,6 +1097,78 @@ body.is-loading .corkboard {
   color: #5a4834;
 }
 
+/* --- Pinned Letterpress Scripture Card (Romans 10:14-15) --- */
+.verse-wrap {
+  display: flex;
+  justify-content: center;
+  padding-top: 4px;
+}
+
+.verse-wrap[hidden] {
+  display: none;
+}
+
+.verse-card {
+  position: relative;
+  margin: 0;
+  width: 100%;
+  max-width: 720px;
+  background: linear-gradient(175deg, #fbf4e4 0%, #f3e7cf 100%);
+  padding: 10px;
+  border-radius: 3px;
+  box-shadow:
+    0 2px 3px rgba(34, 18, 6, 0.2),
+    0 10px 22px rgba(34, 18, 6, 0.22);
+  transform: rotate(-0.55deg);
+}
+
+.verse-tape {
+  width: 82px;
+  top: -10px;
+  transform: translateX(-50%) rotate(1.4deg);
+}
+
+.verse-inner {
+  position: relative;
+  border: 1px solid rgba(138, 102, 54, 0.42);
+  outline: 1px solid rgba(138, 102, 54, 0.2);
+  outline-offset: -5px;
+  padding: 24px 28px 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.verse-mark {
+  font-family: var(--font-serif);
+  font-size: 2.6rem;
+  line-height: 0.55;
+  color: rgba(180, 65, 28, 0.42);
+  user-select: none;
+  margin-bottom: -2px;
+}
+
+.verse-text {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(0.95rem, 1.8vw, 1.05rem);
+  line-height: 1.65;
+  color: #34271c;
+}
+
+.verse-ref {
+  margin-top: 2px;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #1f4d3a;
+}
+
 /* --- Footer --- */
 .board-footer {
   text-align: center;
