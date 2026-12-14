@@ -75,7 +75,6 @@
 ### Social Media
 - social_note_title: Short videos & updates
 - social_note_body: I share photos and short videos on Instagram, and repost the videos to YouTube & TikTok.
-- instagram_badge: Main
 
 ### More Cards (Sponsor & Contact)
 - sponsor_badge: Support
@@ -135,7 +134,6 @@
 ### Social Media
 - social_note_title: Korte video's & updates
 - social_note_body: Ik deel foto's en korte video's op Instagram, en plaats de video's ook op YouTube & TikTok.
-- instagram_badge: Hoofdkanaal
 
 ### Meer-kaarten (Sponsor & Contact)
 - sponsor_badge: Steun

@@ -49,7 +49,6 @@ const DEFAULT_CONFIG = {
     blog_nl_cta: "Lees berichten →",
     social_note_title: "Short videos & updates",
     social_note_body: "I share photos and short videos on Instagram, and repost the videos to YouTube & TikTok.",
-    instagram_badge: "Main",
     sponsor_badge: "Support",
     sponsor_title: "Sponsor me",
     sponsor_desc:
@@ -98,7 +97,6 @@ const DEFAULT_CONFIG = {
     blog_nl_cta: "Lees berichten →",
     social_note_title: "Korte video's & updates",
     social_note_body: "Ik deel foto's en korte video's op Instagram, en plaats de video's ook op YouTube & TikTok.",
-    instagram_badge: "Hoofdkanaal",
     sponsor_badge: "Steun",
     sponsor_title: "Sponsor mij",
     sponsor_desc:
@@ -271,14 +269,10 @@ function setLanguage(lang) {
     }
   });
 
-  // Hide optional pills/badges if left empty in config.md
+  // Hide optional currently pill if left empty in config.md
   const currentlyPill = document.getElementById("currently-pill");
   if (currentlyPill) {
     currentlyPill.hidden = !dict.currently_text;
-  }
-  const igBadge = document.getElementById("instagram-badge");
-  if (igBadge) {
-    igBadge.hidden = !dict.instagram_badge;
   }
 
   document.querySelectorAll(".lang-btn").forEach((btn) => {

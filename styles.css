@@ -602,9 +602,9 @@ button:focus-visible {
 .ig-viewfinder {
   position: relative;
   flex: 1;
-  min-height: 118px;
+  min-height: 124px;
   border-radius: 2px;
-  padding: 16px 14px 32px;
+  padding: 18px;
   background: linear-gradient(135deg, #fde68a 0%, #f9a8d4 52%, #c4b5fd 100%);
   border: 1px solid rgba(157, 23, 77, 0.16);
   display: flex;
@@ -615,9 +615,9 @@ button:focus-visible {
 /* Camera Viewfinder Corner Brackets */
 .vf-corner {
   position: absolute;
-  width: 10px;
-  height: 10px;
-  border-color: rgba(255, 255, 255, 0.78);
+  width: 11px;
+  height: 11px;
+  border-color: rgba(255, 255, 255, 0.8);
   border-style: solid;
   pointer-events: none;
 }
@@ -626,43 +626,21 @@ button:focus-visible {
 .vf-bl { bottom: 8px; left: 8px; border-width: 0 0 2px 2px; }
 .vf-br { bottom: 8px; right: 8px; border-width: 0 2px 2px 0; }
 
-.main-platform-badge {
-  position: absolute;
-  bottom: 9px;
-  left: 50%;
-  transform: translateX(-50%);
-  white-space: nowrap;
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: #831843;
-  background: rgba(255, 255, 255, 0.9);
-  padding: 2px 8px;
-  border-radius: 999px;
-  box-shadow: 0 1px 4px rgba(131, 24, 67, 0.16);
-}
-
-.main-platform-badge[hidden] {
-  display: none;
-}
-
 .ig-emblem {
-  width: 50px;
-  height: 50px;
-  border-radius: 14px;
+  width: 78px;
+  height: 78px;
+  border-radius: 20px;
   background: rgba(255, 255, 255, 0.88);
   color: #c0266c;
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 6px 14px rgba(131, 24, 67, 0.2);
+  box-shadow: 0 8px 18px rgba(131, 24, 67, 0.2);
 }
 
 .ig-emblem svg {
-  width: 26px;
-  height: 26px;
+  width: 46px;
+  height: 46px;
 }
 
 .ig-caption {
