@@ -426,10 +426,11 @@ async function init() {
     }
   } catch (_) {
     // Falls back cleanly to DEFAULT_CONFIG when opened directly via file://
+  } finally {
+    applyProfileAndLinks();
+    setLanguage(detectInitialLanguage());
+    document.body.classList.remove("is-loading");
   }
-
-  applyProfileAndLinks();
-  setLanguage(detectInitialLanguage());
 }
 
 init();

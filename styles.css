@@ -94,6 +94,11 @@ button:focus-visible {
   display: flex;
   flex-direction: column;
   gap: 28px;
+  transition: opacity 0.16s ease;
+}
+
+body.is-loading .corkboard {
+  opacity: 0;
 }
 
 /* --- Top Bar (Plaque + Language Toggle) --- */

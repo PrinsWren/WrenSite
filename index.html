@@ -10,9 +10,10 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://wren.be" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg?v=1" />
-  <link rel="stylesheet" href="styles.css?v=4" />
+  <link rel="stylesheet" href="styles.css?v=5" />
+  <noscript><style>body.is-loading .corkboard { opacity: 1; }</style></noscript>
 </head>
-<body>
+<body class="is-loading">
   <div class="wall">
     <main class="board-frame" aria-label="Noticeboard">
       <div class="corkboard">
@@ -45,30 +46,26 @@
               </svg>
             </div>
             <div class="polaroid-caption">
-              <strong id="profile-name">Wren</strong>
-              <span data-field="role">Missionary · Stories &amp; Videos</span>
+              <strong id="profile-name"></strong>
+              <span data-field="role"></span>
             </div>
           </div>
 
           <div class="welcome-note tilt-right">
             <span class="pin pin--amber" aria-hidden="true"></span>
-            <p class="note-kicker" data-field="welcome_kicker">Welcome!</p>
-            <h1 class="note-heading" data-field="welcome_heading">
-              Glad you stopped by my corner of the web.
-            </h1>
-            <p class="note-body" data-field="welcome_body">
-              Here you can read my English and Dutch blogs, catch occasional short videos, or find out how to get in touch and partner with my work.
-            </p>
+            <p class="note-kicker" data-field="welcome_kicker"></p>
+            <h1 class="note-heading" data-field="welcome_heading"></h1>
+            <p class="note-body" data-field="welcome_body"></p>
             <div class="currently-pill" id="currently-pill">
               <span class="status-dot" aria-hidden="true"></span>
-              <span data-field="currently_text">Currently: writing new updates &amp; filming shorts</span>
+              <span data-field="currently_text"></span>
             </div>
           </div>
         </header>
 
         <!-- Section 1: Blog -->
         <section class="board-section" aria-labelledby="heading-blogs">
-          <div class="tape-label" id="heading-blogs" data-field="category_blog">Blog</div>
+          <div class="tape-label" id="heading-blogs" data-field="category_blog"></div>
 
           <div class="blog-grid">
             <a href="#blog-en" id="link-blog-en" class="paper-card notebook-card notebook-card--en tilt-slight-left" target="_blank" rel="noopener noreferrer">
@@ -76,14 +73,12 @@
               <span class="notebook-holes" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
               <div class="notebook-body">
                 <div class="card-top">
-                  <span class="ink-stamp ink-stamp--en" data-field="blog_en_stamp">English</span>
+                  <span class="ink-stamp ink-stamp--en" data-field="blog_en_stamp"></span>
                   <span class="card-arrow" aria-hidden="true">↗</span>
                 </div>
-                <h2 class="card-title" data-field="blog_en_title">Blog [English]</h2>
-                <p class="card-desc" data-field="blog_en_desc">
-                  Stories from the field, reflections, and longer updates in English.
-                </p>
-                <span class="card-cta" data-field="blog_en_cta">Read posts →</span>
+                <h2 class="card-title" data-field="blog_en_title"></h2>
+                <p class="card-desc" data-field="blog_en_desc"></p>
+                <span class="card-cta" data-field="blog_en_cta"></span>
               </div>
             </a>
 
@@ -92,14 +87,12 @@
               <span class="notebook-holes" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
               <div class="notebook-body">
                 <div class="card-top">
-                  <span class="ink-stamp ink-stamp--nl" data-field="blog_nl_stamp">Nederlands</span>
+                  <span class="ink-stamp ink-stamp--nl" data-field="blog_nl_stamp"></span>
                   <span class="card-arrow" aria-hidden="true">↗</span>
                 </div>
-                <h2 class="card-title" data-field="blog_nl_title">Blog [Nederlands]</h2>
-                <p class="card-desc" data-field="blog_nl_desc">
-                  Verhalen, gebedspunten en langere updates in het Nederlands.
-                </p>
-                <span class="card-cta" data-field="blog_nl_cta">Lees berichten →</span>
+                <h2 class="card-title" data-field="blog_nl_title"></h2>
+                <p class="card-desc" data-field="blog_nl_desc"></p>
+                <span class="card-cta" data-field="blog_nl_cta"></span>
               </div>
             </a>
           </div>
@@ -107,16 +100,14 @@
 
         <!-- Section 2: Social media -->
         <section class="board-section" aria-labelledby="heading-socials">
-          <div class="tape-label" id="heading-socials" data-field="category_social">Social media</div>
+          <div class="tape-label" id="heading-socials" data-field="category_social"></div>
 
           <div class="social-grid">
             <!-- Left: Post-it Note explaining social media -->
             <div class="social-postit tilt-left">
               <span class="postit-tape" aria-hidden="true"></span>
-              <h2 class="postit-title" data-field="social_note_title">Short videos &amp; updates</h2>
-              <p class="postit-body" data-field="social_note_body">
-                I share photos and short videos on Instagram, and repost the videos to YouTube &amp; TikTok.
-              </p>
+              <h2 class="postit-title" data-field="social_note_title"></h2>
+              <p class="postit-body" data-field="social_note_body"></p>
             </div>
 
             <!-- Middle: Instagram Featured Polaroid -->
@@ -177,7 +168,7 @@
 
         <!-- Section 3: More -->
         <section class="board-section" aria-labelledby="heading-connect">
-          <div class="tape-label" id="heading-connect" data-field="category_more">More</div>
+          <div class="tape-label" id="heading-connect" data-field="category_more"></div>
 
           <div class="connect-grid">
             <!-- Sponsor Me: Fine Stationery + Wax Seal -->
@@ -185,18 +176,16 @@
               <span class="pin pin--gold" aria-hidden="true"></span>
               <div class="sponsor-inner">
                 <div class="card-top">
-                  <span class="sponsor-badge" data-field="sponsor_badge">Support</span>
+                  <span class="sponsor-badge" data-field="sponsor_badge"></span>
                   <span class="wax-seal" aria-hidden="true">
                     <svg viewBox="0 0 20 20" fill="currentColor">
                       <path d="M9.653 16.915l-.005-.003-.019-.01a20.759 20.759 0 0 1-1.162-.682 22.045 22.045 0 0 1-2.582-1.9C4.045 12.733 2 10.352 2 7.5a4.5 4.5 0 0 1 8-2.828A4.5 4.5 0 0 1 18 7.5c0 2.852-2.044 5.233-3.885 6.82a22.049 22.049 0 0 1-3.744 2.582l-.019.01-.005.003h-.002a.723.723 0 0 1-.692 0h-.002z"/>
                     </svg>
                   </span>
                 </div>
-                <h2 class="card-title" data-field="sponsor_title">Sponsor me</h2>
-                <p class="card-desc" data-field="sponsor_desc">
-                  Interested in supporting my mission work financially or through prayer? Find all the info here.
-                </p>
-                <span class="card-cta" data-field="sponsor_cta">View support info →</span>
+                <h2 class="card-title" data-field="sponsor_title"></h2>
+                <p class="card-desc" data-field="sponsor_desc"></p>
+                <span class="card-cta" data-field="sponsor_cta"></span>
               </div>
             </button>
 
@@ -205,14 +194,12 @@
               <span class="pin pin--green" aria-hidden="true"></span>
               <div class="postcard-inner">
                 <div class="card-top">
-                  <span class="airmail-badge" data-field="contact_badge">Postcard</span>
-                  <span class="postage-stamp" data-field="contact_stamp" aria-hidden="true">BE</span>
+                  <span class="airmail-badge" data-field="contact_badge"></span>
+                  <span class="postage-stamp" data-field="contact_stamp" aria-hidden="true"></span>
                 </div>
-                <h2 class="card-title" data-field="contact_title">Contact</h2>
-                <p class="card-desc" data-field="contact_desc">
-                  Have a question, want to invite me to share, or just want to say hello? Send me a message.
-                </p>
-                <span class="card-cta" data-field="contact_cta">Get in touch →</span>
+                <h2 class="card-title" data-field="contact_title"></h2>
+                <p class="card-desc" data-field="contact_desc"></p>
+                <span class="card-cta" data-field="contact_cta"></span>
               </div>
             </button>
           </div>
@@ -220,7 +207,7 @@
 
         <!-- Footer -->
         <footer class="board-footer">
-          <span data-field="footer_note">Thanks for visiting wren.be</span>
+          <span data-field="footer_note"></span>
         </footer>
 
       </div>
@@ -290,6 +277,6 @@
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <script src="script.js?v=5"></script>
+  <script src="script.js?v=6"></script>
 </body>
 </html>
