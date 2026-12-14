@@ -134,7 +134,7 @@
 - sponsor_title: Sponsor mij
 - sponsor_desc: Wil je mijn zendingswerk financieel of in gebed ondersteunen? Hier vind je alle gegevens.
 - sponsor_cta: Bekijk steuninfo →
-- contact_badge: Ansichtkaart
+- contact_badge: Portkaart
 - contact_stamp: BE
 - contact_title: Contact
 - contact_desc: Heb je een vraag, wil je me uitnodigen om iets te delen, of gewoon even hallo zeggen?
