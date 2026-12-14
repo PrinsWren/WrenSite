@@ -1097,82 +1097,136 @@ body.is-loading .corkboard {
   color: #5a4834;
 }
 
-/* --- Pinned Letterpress Scripture Card (Romans 10:14-15) --- */
-.verse-wrap {
-  display: flex;
-  justify-content: center;
-  padding-top: 4px;
-}
-
-.verse-wrap[hidden] {
+/* --- Section 3: Why / Waarom (Open Pocket Bible Book) --- */
+#verse-card[hidden] {
   display: none;
 }
 
-.verse-card {
+.bible-book {
   position: relative;
   margin: 0;
   width: 100%;
-  max-width: 720px;
-  background: linear-gradient(175deg, #fbf4e4 0%, #f3e7cf 100%);
-  padding: 10px;
-  border-radius: 3px;
+  padding: 8px 11px 10px;
+  border-radius: 7px;
+  /* Rich dark-burgundy/espresso leather Bible cover */
+  background:
+    linear-gradient(180deg, rgba(255, 226, 184, 0.08) 0%, transparent 25%, rgba(0, 0, 0, 0.28) 100%),
+    linear-gradient(90deg, #3c1816 0%, #52221e 18%, #2a0f0e 50%, #52221e 82%, #3c1816 100%);
+  border: 1px solid rgba(212, 174, 106, 0.38);
   box-shadow:
-    0 2px 3px rgba(34, 18, 6, 0.2),
-    0 10px 22px rgba(34, 18, 6, 0.22);
-  transform: rotate(-0.55deg);
+    0 3px 5px rgba(26, 12, 4, 0.34),
+    0 14px 28px rgba(26, 12, 4, 0.34),
+    inset 0 0 0 2px rgba(212, 174, 106, 0.22);
+  transform: rotate(-0.45deg);
 }
 
-.verse-tape {
-  width: 82px;
-  top: -10px;
-  transform: translateX(-50%) rotate(1.4deg);
+/* Crimson satin ribbon bookmark draped down the center spine */
+.bible-ribbon {
+  position: absolute;
+  top: -3px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 15px;
+  height: calc(100% + 22px);
+  background: linear-gradient(90deg, #7f151b 0%, #b91c1c 45%, #8f171d 100%);
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 94%, 0 100%);
+  box-shadow: 1px 4px 6px rgba(26, 10, 4, 0.34);
+  z-index: 4;
+  pointer-events: none;
+  opacity: 0.92;
 }
 
-.verse-inner {
+/* Open stacked cream Bible pages */
+.bible-pages {
   position: relative;
-  border: 1px solid rgba(138, 102, 54, 0.42);
-  outline: 1px solid rgba(138, 102, 54, 0.2);
-  outline-offset: -5px;
-  padding: 24px 28px 20px;
-  text-align: center;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 10px;
+  border-radius: 3px;
+  padding: 22px 34px 24px;
+  background-color: #fbf5e6;
+  background-image:
+    /* Left stacked page edges */
+    repeating-linear-gradient(
+      90deg,
+      rgba(146, 118, 82, 0.34) 0px,
+      rgba(146, 118, 82, 0.34) 1px,
+      transparent 1px,
+      transparent 3px
+    ),
+    /* Right stacked page edges */
+    repeating-linear-gradient(
+      90deg,
+      rgba(146, 118, 82, 0.34) 0px,
+      rgba(146, 118, 82, 0.34) 1px,
+      transparent 1px,
+      transparent 3px
+    ),
+    /* Open-book center spine curvature shading */
+    linear-gradient(
+      90deg,
+      rgba(130, 100, 62, 0.14) 0%,
+      rgba(255, 252, 244, 0.5) 6%,
+      transparent 18%,
+      transparent 44%,
+      rgba(96, 68, 36, 0.08) 47.5%,
+      rgba(68, 44, 20, 0.22) 50%,
+      rgba(96, 68, 36, 0.08) 52.5%,
+      transparent 56%,
+      transparent 82%,
+      rgba(255, 252, 244, 0.5) 94%,
+      rgba(130, 100, 62, 0.14) 100%
+    );
+  background-size: 9px 100%, 9px 100%, 100% 100%;
+  background-position: left top, right top, center top;
+  background-repeat: no-repeat;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.75),
+    inset 0 -2px 5px rgba(96, 68, 36, 0.16);
 }
 
-.verse-title {
+/* Classic Bible running page header */
+.bible-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 48px;
+  align-items: baseline;
+  padding-bottom: 10px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid rgba(138, 104, 62, 0.34);
+}
+
+.bible-title {
   margin: 0;
   font-family: var(--font-hand);
-  font-size: clamp(1.55rem, 2.8vw, 1.8rem);
+  font-size: clamp(1.4rem, 2.4vw, 1.65rem);
   font-weight: 700;
-  line-height: 1.15;
-  color: #a63a17;
-  padding-bottom: 6px;
-  border-bottom: 1px solid rgba(138, 102, 54, 0.3);
+  line-height: 1.1;
+  color: #8f221b;
 }
 
-.verse-title[hidden] {
+.bible-title[hidden] {
   display: none;
 }
 
-.verse-text {
+.bible-ref {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #6b5439;
+  text-align: right;
+}
+
+/* Two-page flowing Scripture text */
+.bible-text {
   margin: 0;
   font-family: var(--font-serif);
   font-style: italic;
-  font-size: clamp(0.95rem, 1.8vw, 1.05rem);
-  line-height: 1.65;
-  color: #34271c;
-}
-
-.verse-ref {
-  margin-top: 2px;
-  font-family: var(--font-mono);
-  font-size: 0.76rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: #1f4d3a;
+  font-size: clamp(0.96rem, 1.65vw, 1.04rem);
+  line-height: 1.72;
+  color: #2f2318;
+  columns: 2;
+  column-gap: 48px;
+  text-align: left;
 }
 
 /* --- Footer --- */
@@ -1372,6 +1426,52 @@ body.is-loading .corkboard {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 12px;
+  }
+
+  /* Single open Bible page on narrow/mobile screens */
+  .bible-ribbon {
+    left: auto;
+    right: 22px;
+    transform: none;
+    height: 36px;
+    top: -4px;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 76%, 0 100%);
+  }
+
+  .bible-pages {
+    padding: 20px 22px 22px;
+    background-image:
+      repeating-linear-gradient(
+        90deg,
+        rgba(146, 118, 82, 0.32) 0px,
+        rgba(146, 118, 82, 0.32) 1px,
+        transparent 1px,
+        transparent 3px
+      ),
+      linear-gradient(
+        90deg,
+        rgba(96, 68, 36, 0.16) 0%,
+        rgba(255, 252, 244, 0.4) 8%,
+        transparent 20%,
+        transparent 92%,
+        rgba(130, 100, 62, 0.12) 100%
+      );
+    background-size: 8px 100%, 100% 100%;
+    background-position: right top, center top;
+  }
+
+  .bible-header {
+    grid-template-columns: 1fr;
+    gap: 4px;
+    padding-right: 24px;
+  }
+
+  .bible-ref {
+    text-align: left;
+  }
+
+  .bible-text {
+    columns: 1;
   }
 }
 

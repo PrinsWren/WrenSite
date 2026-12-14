@@ -75,6 +75,7 @@
 ### Category Labels
 - category_blog: Blog
 - category_social: Social media
+- category_why: Why
 - category_more: More
 
 ### Social Media
@@ -128,6 +129,7 @@
 ### Categorie-labels
 - category_blog: Blog
 - category_social: Social media
+- category_why: Waarom
 - category_more: Meer
 
 ### Social Media
