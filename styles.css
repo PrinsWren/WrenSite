@@ -1183,22 +1183,6 @@ body.is-loading .corkboard {
   color: #8f7759;
 }
 
-/* Handwritten margin note in warm ink */
-.bible-margin-note {
-  margin: 0 0 10px;
-  font-family: var(--font-hand);
-  font-size: clamp(1.5rem, 2.6vw, 1.75rem);
-  font-weight: 700;
-  line-height: 1.1;
-  color: #a63a17;
-  transform: rotate(-0.5deg);
-  transform-origin: left center;
-}
-
-.bible-margin-note[hidden] {
-  display: none;
-}
-
 /* Printed Bible verse with subtle warm dry-highlighter tint */
 .bible-text {
   margin: 0;
