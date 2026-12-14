@@ -33,7 +33,8 @@
 - direct_link: false
 - giving_url:
 - iban: BE71 9050 6599 5369
-- name: Wiebren Prins · Ref: gift
+- name: Wiebren Prins
+- reference: gift
 
 > Set `direct_link: true` if you want clicking "Sponsor me" to open `giving_url` directly
 > instead of showing the support info popup.
@@ -96,7 +97,8 @@
 - sponsor_modal_title: Partner with my mission work
 - sponsor_modal_intro: My work is made possible by generous friends, churches, and monthly partners. Thank you for considering standing with me!
 - iban_label: Bank / IBAN
-- org_label: Name / Ref
+- name_label: Name
+- ref_label: Reference
 - contact_modal_kicker: Say Hello
 - contact_modal_title: Get in touch
 - contact_modal_intro: Feel free to send an email anytime — whether you have questions, want updates, or just want to connect.
@@ -143,7 +145,8 @@
 - sponsor_modal_title: Bouw mee aan mijn werk
 - sponsor_modal_intro: Mijn werk wordt mogelijk gemaakt door betrokken vrienden, kerken en vaste gevers. Super dankbaar voor iedereen die meedraagt!
 - iban_label: Bankrekening / IBAN
-- org_label: Naam / Omschrijving
+- name_label: Naam
+- ref_label: Mededeling
 - contact_modal_kicker: Hallo zeggen
 - contact_modal_title: Neem contact op
 - contact_modal_intro: Stuur gerust een mailtje — of je nu een vraag hebt, op de hoogte wilt blijven of gewoon even wilt bijpraten.

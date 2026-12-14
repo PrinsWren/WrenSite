@@ -20,9 +20,10 @@ const DEFAULT_CONFIG = {
   },
   sponsor_info: {
     direct_link: "false",
-    giving_url: "https://example.com/give-to-wren",
+    giving_url: "",
     iban: "BE00 0000 0000 0000",
-    organization: "Your Mission Organization · Ref: Wren"
+    name: "Wren",
+    reference: "gift"
   },
   contact_info: {
     direct_link: "false",
@@ -68,7 +69,8 @@ const DEFAULT_CONFIG = {
     sponsor_modal_intro:
       "My work is made possible by generous friends, churches, and monthly partners. Thank you for considering standing with me!",
     iban_label: "Bank / IBAN",
-    org_label: "Name / Ref",
+    name_label: "Name",
+    ref_label: "Reference",
     contact_modal_kicker: "Say Hello",
     contact_modal_title: "Get in touch",
     contact_modal_intro:
@@ -106,7 +108,8 @@ const DEFAULT_CONFIG = {
     sponsor_modal_intro:
       "Mijn werk wordt mogelijk gemaakt door betrokken vrienden, kerken en vaste gevers. Super dankbaar voor iedereen die meedraagt!",
     iban_label: "Bankrekening / IBAN",
-    org_label: "Naam / Omschrijving",
+    name_label: "Naam",
+    ref_label: "Mededeling",
     contact_modal_kicker: "Hallo zeggen",
     contact_modal_title: "Neem contact op",
     contact_modal_intro:
@@ -247,14 +250,18 @@ function applyProfileAndLinks() {
 
   // Sponsor modal details
   const ibanRow = document.getElementById("sponsor-iban-row");
-  const orgRow = document.getElementById("sponsor-org-row");
+  const nameRow = document.getElementById("sponsor-name-row");
+  const refRow = document.getElementById("sponsor-ref-row");
   const infoBox = document.getElementById("sponsor-info-box");
-  const sponsorOrgText = sponsor.name || sponsor.organization || "";
+  const sponsorName = sponsor.name || sponsor.organization || "";
+  const sponsorRef = sponsor.reference || "";
   document.getElementById("sponsor-iban").textContent = sponsor.iban || "";
-  document.getElementById("sponsor-org").textContent = sponsorOrgText;
+  document.getElementById("sponsor-name").textContent = sponsorName;
+  document.getElementById("sponsor-ref").textContent = sponsorRef;
   ibanRow.hidden = !sponsor.iban;
-  orgRow.hidden = !sponsorOrgText;
-  infoBox.hidden = !sponsor.iban && !sponsorOrgText;
+  nameRow.hidden = !sponsorName;
+  refRow.hidden = !sponsorRef;
+  infoBox.hidden = !sponsor.iban && !sponsorName && !sponsorRef;
 
   // Contact modal details
   document.getElementById("contact-email").textContent = contact.email || "";

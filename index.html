@@ -235,9 +235,19 @@
               <button type="button" class="copy-btn" data-copy-target="sponsor-iban" data-field="copy_btn">Copy</button>
             </div>
           </div>
-          <div class="info-row" id="sponsor-org-row">
-            <span class="info-label" data-field="org_label">Organization / Ref</span>
-            <span id="sponsor-org" class="info-value">Your Mission Organization · Ref: Wren</span>
+          <div class="info-row" id="sponsor-name-row">
+            <span class="info-label" data-field="name_label">Name</span>
+            <div class="info-value-wrap">
+              <span id="sponsor-name" class="info-value"></span>
+              <button type="button" class="copy-btn" data-copy-target="sponsor-name" data-field="copy_btn">Copy</button>
+            </div>
+          </div>
+          <div class="info-row" id="sponsor-ref-row">
+            <span class="info-label" data-field="ref_label">Reference</span>
+            <div class="info-value-wrap">
+              <span id="sponsor-ref" class="info-value"></span>
+              <button type="button" class="copy-btn" data-copy-target="sponsor-ref" data-field="copy_btn">Copy</button>
+            </div>
           </div>
         </div>
       </div>
@@ -265,6 +275,6 @@
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <script src="script.js?v=7"></script>
+  <script src="script.js?v=8"></script>
 </body>
 </html>
