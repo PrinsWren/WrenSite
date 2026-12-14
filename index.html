@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=2.0" />
+  <link rel="stylesheet" href="styles.css?v=2.1" />
   <noscript><style>body.is-loading .corkboard { opacity: 1; }</style></noscript>
 </head>
 <body class="is-loading">
@@ -170,18 +170,22 @@
           </div>
         </section>
 
-        <!-- Section 3: Why / Waarom (Pinned Bible Page) -->
+        <!-- Section 3: Why / Waarom (Pinned Bible Page + Right-Edge Bookmark Tabs) -->
         <section class="board-section" id="verse-card" aria-labelledby="heading-why">
           <div class="tape-label" id="heading-why" data-field="category_why"></div>
 
-          <figure class="bible-page">
-            <span class="page-tape page-tape--tl" aria-hidden="true"></span>
-            <span class="page-tape page-tape--br" aria-hidden="true"></span>
-            <div class="bible-running-head">
-              <figcaption class="bible-ref" data-field="verse_ref"></figcaption>
-            </div>
-            <blockquote class="bible-text" data-field="verse_text"></blockquote>
-          </figure>
+          <div class="bible-shell">
+            <figure class="bible-page" id="bible-tabpanel" role="tabpanel">
+              <span class="page-tape page-tape--tl" aria-hidden="true"></span>
+              <span class="page-tape page-tape--br" aria-hidden="true"></span>
+              <div class="bible-running-head">
+                <figcaption class="bible-ref" id="verse-ref"></figcaption>
+              </div>
+              <blockquote class="bible-text" id="verse-text"></blockquote>
+            </figure>
+
+            <div class="bible-tabs" id="bible-tabs" role="tablist" aria-label="Bible passages"></div>
+          </div>
         </section>
 
         <!-- Section 4: More -->
@@ -298,6 +302,6 @@
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <script src="script.js?v=2.0"></script>
+  <script src="script.js?v=2.1"></script>
 </body>
 </html>
