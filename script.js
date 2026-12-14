@@ -344,18 +344,37 @@ function showToast(msg) {
   toastTimer = setTimeout(() => toast.classList.remove("is-visible"), 2000);
 }
 
+async function copyText(text) {
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    try {
+      await navigator.clipboard.writeText(text);
+      return true;
+    } catch (_) {}
+  }
+  try {
+    const ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    const ok = document.execCommand("copy");
+    document.body.removeChild(ta);
+    return ok;
+  } catch (_) {
+    return false;
+  }
+}
+
 document.querySelectorAll(".copy-btn").forEach((btn) => {
   btn.addEventListener("click", async () => {
     const target = document.getElementById(btn.dataset.copyTarget);
     if (!target) return;
     const text = target.textContent.trim();
     const dict = getTextDict(currentLang);
-    try {
-      await navigator.clipboard.writeText(text);
-      showToast(dict.copied_toast || "Copied!");
-    } catch (_) {
-      showToast(text);
-    }
+    const copied = await copyText(text);
+    showToast(copied ? (dict.copied_toast || "Copied!") : text);
   });
 });
 
