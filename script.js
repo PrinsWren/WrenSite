@@ -29,6 +29,16 @@ const DEFAULT_CONFIG = {
     form_url: "",
     email: "hello@wren.be"
   },
+  blog_cards: {
+    blog_en_stamp: "English",
+    blog_en_title: "QuestingWren Blog [English]",
+    blog_en_desc: "Monthly blog sharing longer updates and my experiences following \"quests\" from above.",
+    blog_en_cta: "Read posts →",
+    blog_nl_stamp: "Nederlands",
+    blog_nl_title: "QuestingWrenBlog [Nederlands]",
+    blog_nl_desc: "Maandelijkse blog, langere updates en mijn ervaring \"Quests\" van boven te volgen.",
+    blog_nl_cta: "Lees berichten →"
+  },
   english_text: {
     role: "Missionary · Stories & Videos",
     welcome_kicker: "Welcome!",
@@ -39,14 +49,6 @@ const DEFAULT_CONFIG = {
     category_blog: "Blog",
     category_social: "Social media",
     category_more: "More",
-    blog_en_stamp: "English",
-    blog_en_title: "Blog [English]",
-    blog_en_desc: "Stories from the field, reflections, and longer updates in English.",
-    blog_en_cta: "Read posts →",
-    blog_nl_stamp: "Nederlands",
-    blog_nl_title: "Blog [Nederlands]",
-    blog_nl_desc: "Verhalen, gebedspunten en langere updates in het Nederlands.",
-    blog_nl_cta: "Lees berichten →",
     social_note_title: "Short videos & updates",
     social_note_body: "I share photos and short videos on Instagram, and repost the videos to YouTube & TikTok.",
     sponsor_badge: "Support",
@@ -87,14 +89,6 @@ const DEFAULT_CONFIG = {
     category_blog: "Blog",
     category_social: "Social media",
     category_more: "Meer",
-    blog_en_stamp: "English",
-    blog_en_title: "Blog [English]",
-    blog_en_desc: "Stories from the field, reflections, and longer updates in English.",
-    blog_en_cta: "Read posts →",
-    blog_nl_stamp: "Nederlands",
-    blog_nl_title: "Blog [Nederlands]",
-    blog_nl_desc: "Verhalen, gebedspunten en langere updates in het Nederlands.",
-    blog_nl_cta: "Lees berichten →",
     social_note_title: "Korte video's & updates",
     social_note_body: "Ik deel foto's en korte video's op Instagram, en plaats de video's ook op YouTube & TikTok.",
     sponsor_badge: "Steun",
@@ -233,11 +227,12 @@ function applyProfileAndLinks() {
   const ibanRow = document.getElementById("sponsor-iban-row");
   const orgRow = document.getElementById("sponsor-org-row");
   const infoBox = document.getElementById("sponsor-info-box");
+  const sponsorOrgText = sponsor.name || sponsor.organization || "";
   document.getElementById("sponsor-iban").textContent = sponsor.iban || "";
-  document.getElementById("sponsor-org").textContent = sponsor.organization || "";
+  document.getElementById("sponsor-org").textContent = sponsorOrgText;
   ibanRow.hidden = !sponsor.iban;
-  orgRow.hidden = !sponsor.organization;
-  infoBox.hidden = !sponsor.iban && !sponsor.organization;
+  orgRow.hidden = !sponsorOrgText;
+  infoBox.hidden = !sponsor.iban && !sponsorOrgText;
 
   const sponsorLink = document.getElementById("sponsor-external-link");
   if (sponsor.giving_url) {
@@ -254,7 +249,8 @@ function applyProfileAndLinks() {
 }
 
 function getTextDict(lang) {
-  return lang === "nl" ? config.nederlands_text : config.english_text;
+  const langDict = lang === "nl" ? config.nederlands_text : config.english_text;
+  return { ...langDict, ...(config.blog_cards || {}) };
 }
 
 function setLanguage(lang) {

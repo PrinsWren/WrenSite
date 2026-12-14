@@ -48,6 +48,19 @@
 
 ---
 
+## Blog Cards
+> Shared across both English and Nederlands views (each card stays in its own language).
+- blog_en_stamp: English
+- blog_en_title: QuestingWren Blog [English]
+- blog_en_desc: Monthly blog sharing longer updates and my experiences following "quests" from above.
+- blog_en_cta: Read posts →
+- blog_nl_stamp: Nederlands
+- blog_nl_title: QuestingWrenBlog [Nederlands]
+- blog_nl_desc: Maandelijkse blog, langere updates en mijn ervaring "Quests" van boven te volgen.
+- blog_nl_cta: Lees berichten →
+
+---
+
 ## English Text
 
 ### Intro & Welcome Note
@@ -61,16 +74,6 @@
 - category_blog: Blog
 - category_social: Social media
 - category_more: More
-
-### Blog Cards
-- blog_en_stamp: English
-- blog_en_title: QuestingWren Blog [English]
-- blog_en_desc: Monthly blog sharing longer updates and my experiences following "quests" from above.
-- blog_en_cta: Read posts →
-- blog_nl_stamp: Nederlands
-- blog_nl_title: QuestingWrenBlog [Nederlands]
-- blog_nl_desc: Maandelijkse blog, langere updates en mijn ervaring "Quests" van boven te volgen.
-- blog_nl_cta: Lees berichten →
 
 ### Social Media
 - social_note_title: Short videos & updates
@@ -120,16 +123,6 @@
 - category_blog: Blog
 - category_social: Social media
 - category_more: Meer
-
-### Blog-kaarten
-- blog_en_stamp: English
-- blog_en_title: Blog [English]
-- blog_en_desc: Stories from the field, reflections, and longer updates in English.
-- blog_en_cta: Read posts →
-- blog_nl_stamp: Nederlands
-- blog_nl_title: Blog [Nederlands]
-- blog_nl_desc: Verhalen, gebedspunten en langere updates in het Nederlands.
-- blog_nl_cta: Lees berichten →
 
 ### Social Media
 - social_note_title: Korte video's & updates
