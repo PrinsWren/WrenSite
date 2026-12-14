@@ -5,7 +5,7 @@ A lightweight, static noticeboard landing page for **wren.be**, powered by a sin
 ## Editing Your Site (`config.md`)
 You don't need to touch any HTML, CSS, or JavaScript to update text, links, labels, or your profile photo—just edit **[`config.md`](./config.md)** (even directly in GitHub's web editor):
 
-- **Profile & photo (`## Site & Profile`):** Set `photo: photo.jpg` (after adding your image file to the repo) and choose `photo_position: left` or `right`.
+- **Profile & photo (`## Site & Profile`):** Upload images into the [`media/`](./media) folder (e.g. `media/profile.jpg`), set `photo: profile.jpg`, and choose `photo_position: left` or `right`.
 - **Links (`## Links`):** Update your English blog, Dutch blog, YouTube, Instagram, and TikTok URLs.
 - **Sponsor & Contact (`## Sponsor Info`, `## Contact Info`):** Update your IBAN, organization/reference, giving page URL, and email—or switch `direct_link: true` to open a URL directly instead of the info card.
 - **All labels & card copy (`## English Text`, `## Nederlands Text`):** Edit any category label (`category_blog`, `category_social`, `category_more`), card title, description, stamp, or button text in both languages.

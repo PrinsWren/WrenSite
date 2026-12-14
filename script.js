@@ -192,6 +192,12 @@ function isTrue(val) {
   return String(val || "").toLowerCase() === "true";
 }
 
+function resolveMediaPath(val) {
+  if (!val) return "";
+  if (/^(https?:|data:|\/|\.\/|media\/)/i.test(val)) return val;
+  return "media/" + val;
+}
+
 /* --- Runtime State --- */
 let config = mergeConfig(DEFAULT_CONFIG, {});
 let currentLang = "en";
@@ -221,7 +227,7 @@ function applyProfileAndLinks() {
   if (site.photo) {
     photoEl.innerHTML = "";
     const img = document.createElement("img");
-    img.src = site.photo;
+    img.src = resolveMediaPath(site.photo);
     img.alt = site.name || "Profile photo";
     photoEl.appendChild(img);
   } else {
