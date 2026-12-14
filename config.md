@@ -2,6 +2,7 @@
 
 > Edit any value after the `:` and save (or commit on GitHub) to update your site.
 > Lines starting with `>` or `#` are notes/headings and are ignored by the site.
+> Use `\n` (or `<br>`, or indent the next line with 2 spaces) anywhere in a value to force a line break.
 > Leave optional fields blank after `:` to hide them (like `currently_text`, `iban`, or `giving_url`).
 
 ---
@@ -67,7 +68,7 @@
 - role: Following Quests from God aka missionary
 - welcome_kicker: Welcome!
 - welcome_heading: Glad you stopped by my corner of the web.
-- welcome_body: Here you can read my English and Dutch blogs, my social media, or find out how to get in touch and partner with my work. currently these are innactive as i work on finishing my schoolwork
+- welcome_body: Here you can read my English and Dutch blogs, my social media, or find out how to get in touch and partner with my work.\ncurrently these are innactive as i work on finishing my schoolwork
 - currently_text: Currently: Finishing school before going on the next quest
 
 ### Category Labels
@@ -116,7 +117,7 @@
 - role: Questen volgen van God, M.a.w. zendeling
 - welcome_kicker: Welkom!
 - welcome_heading: Fijn dat je even langskomt op mijn plekje online.
-- welcome_body: Hier vind je mijn Nederlandse en Engelse blog, mijn sociale media, en alle info om contact op te nemen of mijn werk te steunen. momenteel wat inactief om mijn studies af te werken
+- welcome_body: Hier vind je mijn Nederlandse en Engelse blog, mijn sociale media, en alle info om contact op te nemen of mijn werk te steunen.\nmomenteel wat inactief om mijn studies af te werken
 - currently_text: Nu bezig met: School afwerken voor ik op de volgende "quest" ga
 
 ### Categorie-labels

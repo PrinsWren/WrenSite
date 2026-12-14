@@ -125,6 +125,7 @@ const DEFAULT_CONFIG = {
 function parseConfigMarkdown(mdText) {
   const parsed = {};
   let currentSection = null;
+  let lastKey = null;
 
   for (const rawLine of mdText.split(/\r?\n/)) {
     const line = rawLine.trim();
@@ -138,10 +139,22 @@ function parseConfigMarkdown(mdText) {
         .replace(/[^a-z0-9]+/g, "_")
         .replace(/^_|_$/g, "");
       if (!parsed[currentSection]) parsed[currentSection] = {};
+      lastKey = null;
       continue;
     }
 
-    if (!currentSection || line.startsWith("#")) continue;
+    if (!currentSection || line.startsWith("#")) {
+      lastKey = null;
+      continue;
+    }
+
+    // Support indented continuation lines under the previous field as line breaks
+    const isIndentedContinuation =
+      lastKey && /^\s{2,}/.test(rawLine) && !/^[-*]\s+/.test(line);
+    if (isIndentedContinuation) {
+      parsed[currentSection][lastKey] += "\n" + line;
+      continue;
+    }
 
     const cleaned = line.replace(/^[-*]\s+/, "");
     const colonIdx = cleaned.indexOf(":");
@@ -155,10 +168,23 @@ function parseConfigMarkdown(mdText) {
     const value = cleaned.slice(colonIdx + 1).trim();
     if (key) {
       parsed[currentSection][key] = value;
+      lastKey = key;
     }
   }
 
   return parsed;
+}
+
+function setFormattedText(el, rawText) {
+  const normalized = String(rawText ?? "")
+    .replace(/<br\s*\/?>/gi, "\n")
+    .replace(/\\n/g, "\n");
+  const lines = normalized.split("\n");
+  el.textContent = "";
+  lines.forEach((line, idx) => {
+    if (idx > 0) el.appendChild(document.createElement("br"));
+    el.appendChild(document.createTextNode(line));
+  });
 }
 
 function mergeConfig(base, overrides) {
@@ -261,7 +287,7 @@ function setLanguage(lang) {
   document.querySelectorAll("[data-field]").forEach((el) => {
     const key = el.dataset.field;
     if (Object.prototype.hasOwnProperty.call(dict, key)) {
-      el.textContent = dict[key];
+      setFormattedText(el, dict[key]);
     }
   });
 
