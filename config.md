@@ -105,6 +105,7 @@
 - email_label: Email
 
 ### Scripture Card
+- verse_title: Why I'm on this journey
 - verse_text: How then will they call on him in whom they have not believed? And how are they to believe in him of whom they have never heard? And how are they to hear without someone preaching? And how are they to preach unless they are sent? As it is written, “How beautiful are the feet of those who preach the good news!”
 - verse_ref: Romans 10:14–15 (ESV)
 
@@ -157,6 +158,7 @@
 - email_label: E-mail
 
 ### Bijbeltekst-kaart
+- verse_title: Waarom ik op deze reis ben
 - verse_text: Hoe zullen zij dan Hem aanroepen in Wie zij niet geloven? En hoe zullen zij in Hem geloven van Wie zij niet gehoord hebben? En hoe zullen zij horen zonder iemand die predikt? En hoe zullen zij prediken, als zij niet gezonden worden? Zoals geschreven staat: Hoe lieflijk zijn de voeten van hen die vrede verkondigen, van hen die het goede verkondigen!
 - verse_ref: Romeinen 10:14–15 (HSV)
 
