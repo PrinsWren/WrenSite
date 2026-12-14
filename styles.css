@@ -550,13 +550,18 @@ body.is-loading .corkboard {
 .notebook-body {
   position: relative;
   border-radius: 3px 6px 6px 3px;
-  padding: var(--rule) 22px var(--rule) 50px;
+  padding: 0 22px var(--rule) 50px;
   display: flex;
   flex-direction: column;
   gap: 0;
   overflow: hidden;
   background-origin: padding-box;
   background-position: 0 0, 0 0;
+}
+
+.notebook-card .washi-strip {
+  top: -12px;
+  height: 17px;
 }
 
 .notebook-card--en .notebook-body {
@@ -621,9 +626,10 @@ body.is-loading .corkboard {
 .notebook-body .card-top {
   height: var(--rule);
   display: flex;
-  align-items: center;
+  align-items: flex-end;
   justify-content: space-between;
   gap: 8px;
+  padding-bottom: 3px;
 }
 
 .notebook-body .card-title {

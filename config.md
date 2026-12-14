@@ -53,11 +53,11 @@
 ## Blog Cards
 > Shared across both English and Nederlands views (each card stays in its own language).
 - blog_en_stamp: English
-- blog_en_title: QuestingWren Blog [English]
+- blog_en_title: QuestingWren Blog
 - blog_en_desc: Monthly blog sharing longer updates and my experiences following "quests" from above.
 - blog_en_cta: Read posts →
 - blog_nl_stamp: Nederlands
-- blog_nl_title: QuestingWren Blog [Nederlands]
+- blog_nl_title: QuestingWren Blog
 - blog_nl_desc: Maandelijkse blog met langere updates en mijn ervaringen om "quests" van boven te volgen.
 - blog_nl_cta: Lees berichten →
 
